@@ -1,0 +1,1098 @@
+{
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main navigation",
+    "menu": "Menu",
+    "feed": "Feed",
+    "ask": "Ask",
+    "research": "My research",
+    "bookmarks": "Saved",
+    "review": "Review",
+    "admin": "Administration",
+    "notifications": "Notifications",
+    "unread": "unread",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "register": "Create account"
+  },
+  "footer": {
+    "methodology": "Methodology",
+    "ownership": "Ownership and funding",
+    "corrections": "Corrections policy",
+    "privacy": "Privacy and data retention",
+    "reviewers": "Reviewers",
+    "speakers": "People and publishers",
+    "api": "API",
+    "tagline": "Evidence, community opinion and official review — always separate. Local evaluation instance."
+  },
+  "ui": {
+    "working": "Working…",
+    "save": "Save",
+    "saved": "Saved.",
+    "offline": "You are offline. Loaded pages remain readable; sending is paused until the connection returns.",
+    "offlineAction": "No internet connection — nothing was sent. Try again when you are back online.",
+    "updateAvailable": "A new version of the app is available.",
+    "updateNow": "Refresh now",
+    "loading": "Loading…"
+  },
+  "search": {
+    "label": "Search checks",
+    "placeholder": "Search checked claims…",
+    "submit": "Search",
+    "title": "Search",
+    "hint": "Type words from the claim. Search tolerates missing Polish characters and word inflection.",
+    "claims": {
+      "one": "{count} check",
+      "other": "{count} checks"
+    },
+    "noClaims": "No published checks found.",
+    "askInstead": "Request new research",
+    "sources": "Sources"
+  },
+  "home": {
+    "title": "See what the evidence says",
+    "lead": "Ask a question, paste a claim or an article link. You will see the evidence, community opinion and official review — each separately.",
+    "searchPlaceholder": "E.g. “Copernicus was born in Toruń”",
+    "askCta": "Request new research →",
+    "viewsTitle": "Three separate views",
+    "noTruthPercentage": "We never blend these views into a single “truth percentage”. Each has its own sources, rules and limitations.",
+    "latest": "Latest",
+    "moreFeed": "Full feed →"
+  },
+  "views": {
+    "evidence": {
+      "title": "Evidence and AI assessment",
+      "short": "Evidence",
+      "description": "A provisional automated assessment from retrieved sources — with quotations, contrary evidence, limitations and a date."
+    },
+    "community": {
+      "title": "Community opinion",
+      "short": "Community",
+      "description": "What participants think. We count accounts, not people. Opinions never change grades or reviewer decisions."
+    },
+    "official": {
+      "title": "Official review",
+      "short": "Review",
+      "description": "Reviewer decisions with reasoning and sources. They affect grades only after two unconflicted reviewers agree."
+    }
+  },
+  "outcome": {
+    "supported": "Supported",
+    "contradicted": "Contradicted",
+    "misleading": "Missing or misleading context",
+    "insufficient": "Insufficient evidence",
+    "not_checkable": "Not presently fact-checkable"
+  },
+  "opinion": {
+    "supported": "True",
+    "contradicted": "False",
+    "misleading": "Misleading",
+    "insufficient": "Not enough evidence",
+    "unsure": "Unsure"
+  },
+  "decision": {
+    "pending": "Awaiting review",
+    "single_review": "One review (unconfirmed)",
+    "split": "Reviewers disagree",
+    "confirmed": "Confirmed by two reviewers",
+    "disputed": "Disputed — independent review in progress",
+    "reversed": "Reversed"
+  },
+  "topic": {
+    "politics": "Politics",
+    "economy": "Economy",
+    "health": "Health",
+    "science": "Science",
+    "history": "History",
+    "society": "Society",
+    "environment": "Environment",
+    "technology": "Technology",
+    "law": "Law",
+    "international": "World",
+    "sport": "Sport",
+    "culture": "Culture",
+    "other": "Other"
+  },
+  "synthetic": {
+    "short": "Synthetic data",
+    "data": "SYNTHETIC DATA — a demonstration or test record. It does not describe a real check.",
+    "provider": "SYNTHETIC RESULT — produced by the test provider without real research. For software testing only."
+  },
+  "feed": {
+    "title": "Feed",
+    "description": "Chronological: new publications, assessments, decisions, appeals and corrections. No personalisation.",
+    "empty": "Nothing here yet.",
+    "older": "Older →",
+    "aiOutcome": "AI assessment:",
+    "officialOutcome": "Reviewer decision:",
+    "kind": {
+      "claim_published": "Check published",
+      "assessment_added": "New assessment version",
+      "version_created": "New claim version",
+      "decision_confirmed": "Decision confirmed",
+      "decision_disputed": "Decision disputed",
+      "appeal_resolved": "Appeal resolved",
+      "correction_published": "Correction"
+    }
+  },
+  "auth": {
+    "email": "E-mail address",
+    "emailHint": "Not public. Used for verification and account recovery.",
+    "handle": "Public pseudonym",
+    "handleHint": "3–30 characters: letters, digits, _ . -. Shown with your contributions.",
+    "password": "Password",
+    "passwordHint": "At least 10 characters.",
+    "passwordRepeat": "Repeat password",
+    "newPassword": "New password",
+    "register": {
+      "title": "Create account",
+      "lead": "An account lets you request research, publish checks and take part in discussion.",
+      "consent": "By creating an account you accept the rules in the methodology and privacy pages.",
+      "submit": "Create account",
+      "sent": "We sent a verification link to {email}. Open it to activate your account (locally: the Mailpit inbox)."
+    },
+    "login": {
+      "title": "Sign in",
+      "lead": "Sign in with your e-mail and password.",
+      "submit": "Sign in",
+      "forgot": "Forgot your password?",
+      "noAccount": "Create account",
+      "resend": "Resend verification link"
+    },
+    "verify": {
+      "title": "E-mail verification",
+      "lead": "Didn't get the link? We'll send a new one.",
+      "submit": "Send link",
+      "sent": "If the account exists and is unverified, we sent a new link."
+    },
+    "forgot": {
+      "title": "Password recovery",
+      "lead": "Enter your account e-mail. We will send a link to set a new password.",
+      "submit": "Send link",
+      "sent": "If the account exists, we sent a password reset link. It is valid for one hour."
+    },
+    "reset": {
+      "title": "New password",
+      "lead": "Set a new password. All existing sessions will be signed out.",
+      "submit": "Set password",
+      "done": "Password changed."
+    },
+    "twoFactor": {
+      "title": "Two-step verification",
+      "lead": "Enter the code from your authenticator app.",
+      "code": "App code",
+      "backupCode": "Backup code",
+      "submit": "Confirm",
+      "useBackup": "Use a backup code",
+      "useApp": "Use the app"
+    },
+    "welcome": {
+      "title": "Welcome to czytoprawda",
+      "verified": "E-mail confirmed. You are signed in as @{handle}.",
+      "verifiedSignIn": "E-mail confirmed. You can sign in now."
+    },
+    "errors": {
+      "INVALID_EMAIL_OR_PASSWORD": "Wrong e-mail or password.",
+      "EMAIL_NOT_VERIFIED": "Your e-mail is not verified yet. We sent a new verification link.",
+      "USER_ALREADY_EXISTS": "An account with this e-mail already exists.",
+      "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "An account with this e-mail already exists.",
+      "PASSWORD_TOO_SHORT": "Password is too short (min. 10 characters).",
+      "PASSWORD_TOO_LONG": "Password is too long.",
+      "INVALID_EMAIL": "Invalid e-mail address.",
+      "INVALID_PASSWORD": "Wrong password.",
+      "INVALID_HANDLE": "Pseudonym must be 3–30 characters: letters, digits, _ . -",
+      "HANDLE_TAKEN": "This pseudonym is taken.",
+      "INVALID_TOKEN": "The link is invalid or has expired.",
+      "TOKEN_EXPIRED": "The link has expired.",
+      "PASSWORD_MISMATCH": "Passwords do not match.",
+      "INVALID_CODE": "Invalid code.",
+      "INVALID_BACKUP_CODE": "Invalid backup code.",
+      "INVALID_TWO_FACTOR_COOKIE": "The sign-in session expired. Please sign in again.",
+      "ACCOUNT_TEMPORARILY_LOCKED": "Too many attempts. The account is temporarily locked.",
+      "TOO_MANY_ATTEMPTS_REQUEST_NEW_CODE": "Too many attempts.",
+      "SESSION_NOT_FRESH": "For security, please sign in again.",
+      "OWNER_CANNOT_DELETE": "The owner account cannot be deleted."
+    }
+  },
+  "mail": {
+    "verify": {
+      "subject": "Confirm your e-mail — czytoprawda",
+      "body": "To activate your czytoprawda account, open this link (valid for 24 hours):"
+    },
+    "reset": {
+      "subject": "Password reset — czytoprawda",
+      "body": "To set a new password, open this link (valid for 1 hour):"
+    },
+    "delete": {
+      "subject": "Account deletion — czytoprawda",
+      "body": "To confirm account deletion, open this link:"
+    },
+    "ignore": "If this wasn't you, ignore this message."
+  },
+  "ask": {
+    "title": "Request research",
+    "lead": "Research is private. You will see progress and results; you publish only if you choose to.",
+    "kind": "What do you want to check?",
+    "kinds": {
+      "question": "Question",
+      "statement": "Statement",
+      "url": "Article link"
+    },
+    "textLabel": "Text",
+    "urlLabel": "Article address",
+    "hints": {
+      "question": "E.g. “Did Poland join NATO in 2004?” Asking a question does not endorse the claim.",
+      "statement": "One concrete factual claim, ideally with a date and place.",
+      "url": "We will check one main claim from the article and tell you which one."
+    },
+    "similar": "Similar published checks — the answer may already exist:",
+    "privacy": "The text will be sent to the AI provider to perform the research (details: Privacy).",
+    "submit": "Start research",
+    "notePrivate": "Your question never becomes public. Publication reveals only the interpreted claim and the result.",
+    "noteArticle": "For an article we check one claim — we do not promise to check all of them.",
+    "noteCost": "Each new research uses a paid AI model (max. {max}). Repeating a question returns your earlier result at no cost."
+  },
+  "research": {
+    "listTitle": "My research",
+    "listLead": "Your private research history. Only you can see it.",
+    "listEmpty": "You have no research yet.",
+    "private": "Private",
+    "published": "Published",
+    "cost": "cost",
+    "yourInput": "Your request (private)",
+    "inputPrivate": "This text will not be published.",
+    "progress": "Progress",
+    "reusedOwn": "You researched the same question recently — showing that result at no extra cost. To research again, refresh after publishing or change the wording.",
+    "deadline": "time limit: {time}",
+    "workerOffline": "The research worker is not responding. The request will wait; if it does not start before the time limit, it will be marked as failed.",
+    "pollError": "Could not refresh the status. Retrying…",
+    "stage": {
+      "queued": "Queued",
+      "interpreting": "Interpreting the claim",
+      "researching": "Searching for sources",
+      "retrieving": "Retrieving documents",
+      "assessing": "Assessing evidence",
+      "validating": "Validating quotations"
+    },
+    "stageState": {
+      "done": "done",
+      "active": "in progress",
+      "waiting": "waiting"
+    },
+    "status": {
+      "queued": "Queued",
+      "interpreting": "Interpreting",
+      "needs_clarification": "Needs clarification",
+      "researching": "Searching",
+      "retrieving": "Retrieving",
+      "assessing": "Assessing",
+      "validating": "Validating",
+      "completed": "Completed",
+      "failed": "Failed",
+      "interrupted": "Interrupted",
+      "cancelled": "Cancelled"
+    },
+    "clarifyTitle": "Clarify what you mean",
+    "clarifyOther": "Something else (I'll type it)",
+    "clarifyAnswer": "Your answer",
+    "clarifySubmit": "Continue research",
+    "clarificationExpired": "Research cancelled — no clarification was received in time.",
+    "cancelled": "Research cancelled.",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "interruptedWarning": "The previous AI provider request was interrupted and may have been billed. We charged it at its maximum cost. Retrying may cost again (up to {max}).",
+    "error": {
+      "provider_error": "The AI provider returned an error. Existing pages work normally; you can retry later.",
+      "provider_auth": "The AI provider rejected the API key. Check OPENAI_API_KEY.",
+      "provider_bad_request": "The AI provider rejected the request.",
+      "provider_rate_limited": "The AI provider is rate limiting requests. Try again in a few minutes.",
+      "provider_invalid_json": "The AI provider returned an invalid response.",
+      "provider_incomplete": "The AI provider response was incomplete (length limit reached).",
+      "provider_not_configured": "Research is disabled: the AI provider API key (OPENAI_API_KEY) is missing.",
+      "uncertain_provider_call": "An AI provider request was interrupted mid-flight and we do not know whether it ran. It is never repeated automatically.",
+      "connection_or_timeout": "The connection to the AI provider was lost or timed out.",
+      "aborted": "Research was stopped (time limit or service shutdown).",
+      "unexpected_error": "Unexpected error during the request.",
+      "internal_error": "An internal error occurred.",
+      "deadline_exceeded": "Research exceeded its time limit.",
+      "budget_exhausted": "The spending limit was reached — new paid research is paused.",
+      "budget_period_missing": "No approved budget — paid research is paused.",
+      "evaluation_budget_exhausted": "The evaluation part of the budget is used up.",
+      "pricing_unknown": "Unknown pricing for the configured model — research is paused.",
+      "invalid_assessment": "The assessment failed structural validation.",
+      "article_blocked": "The article address is not allowed (e.g. a local network).",
+      "article_inaccessible": "The article could not be retrieved.",
+      "article_too_large": "The article is too large.",
+      "article_unsupported": "Unsupported article format (HTML and text PDFs are supported).",
+      "article_timeout": "Retrieving the article timed out.",
+      "article_error": "Error while retrieving the article.",
+      "claim_not_found": "Check not found."
+    },
+    "interpretation": "Interpretation",
+    "investigatedClaim": "Investigated claim",
+    "claimKind": "Kind",
+    "timePeriod": "Period",
+    "otherClaims": "Other claims in the article that were not checked:",
+    "kind": {
+      "factual": "Factual claim",
+      "opinion": "Opinion",
+      "prediction": "Prediction",
+      "vague": "Too vague",
+      "question_without_claim": "Question without a claim"
+    },
+    "result": "Result",
+    "sourcesTitle": {
+      "one": "Source found ({count})",
+      "other": "Sources found ({count})"
+    },
+    "fetch": {
+      "ok": "retrieved",
+      "inaccessible": "inaccessible",
+      "blocked": "blocked (security)",
+      "too_large": "too large",
+      "unsupported": "unsupported format",
+      "timeout": "timed out",
+      "error": "retrieval error"
+    },
+    "usage": "Usage and cost",
+    "usageCols": {
+      "stage": "Stage",
+      "status": "Status",
+      "tokens": "Tokens (in/out)",
+      "searches": "Searches",
+      "time": "Time",
+      "cost": "Cost"
+    },
+    "callStatus": {
+      "started": "in progress",
+      "succeeded": "done",
+      "failed": "error",
+      "uncertain": "uncertain"
+    },
+    "reserved": "reserved {amount}",
+    "totalCost": "Total measured cost: {amount}",
+    "costNote": "Costs computed from reported usage and published prices (before taxes). * = request with uncertain outcome charged at its maximum. Amounts in the provider dashboard are authoritative.",
+    "publishedAt": "This research is published.",
+    "openPublic": "Open the public check →",
+    "event": {
+      "queued": "Queued",
+      "clarified": "Clarification received",
+      "retried": "Retried",
+      "cancelled": "Cancelled",
+      "interpreting": "Interpreting",
+      "needsClarification": "Clarification needed",
+      "researching": "Searching",
+      "retrieving": "Retrieving",
+      "assessing": "Assessing",
+      "validating": "Validating",
+      "completed": "Completed",
+      "interrupted": "Interrupted",
+      "failed": "Failed",
+      "deadline": "Time limit exceeded",
+      "clarificationExpired": "Clarification wait expired"
+    }
+  },
+  "publish": {
+    "title": "Publish and ask the community",
+    "refreshTitle": "Add as a new assessment version",
+    "lead": "Publishing is deliberate and one-off. Review exactly what will become public.",
+    "previewTitle": "Publication preview",
+    "willPublishClaim": "Claim",
+    "willPublishAssessment": "AI assessment with reasoning, limitations and date",
+    "willPublishSources": {
+      "one": "{count} cited source",
+      "other": "{count} cited sources"
+    },
+    "willPublishHandle": "That it was published by @{handle}",
+    "staysPrivate": "Stays private: your original question, research log, costs and e-mail.",
+    "topic": "Topic",
+    "attribute": "Someone explicitly made this claim — I want to attribute it",
+    "assertionLegend": "Attribution",
+    "assertionExplain": "An attribution affects that person's or publisher's grade only after a reviewer verifies it. Give an exact quotation and source.",
+    "submit": "Publish and ask the community"
+  },
+  "assessment": {
+    "provisional": "Provisional",
+    "asOf": "As of",
+    "conflicts": "Conflicting evidence",
+    "stance": {
+      "supports": "Supporting evidence",
+      "contradicts": "Contradicting evidence",
+      "context": "Context"
+    },
+    "independentSources": {
+      "one": "{count} independent source",
+      "other": "{count} independent sources"
+    },
+    "translation": "Translation (machine)",
+    "published": "published",
+    "retrieved": "retrieved",
+    "noCitations": "No quotations passed validation.",
+    "limitations": "Limitations",
+    "validation": "How this assessment was checked",
+    "validationExplain": "Every quotation was compared with the retrieved text; invented quotations are removed. Copies of the same text count as one source. Validation does not prove the interpretation is right.",
+    "validIndependent": "Independent sources in valid quotations: supporting {supports}, contradicting {contradicts}.",
+    "downgradedFrom": "Outcome downgraded from “{from}” because quotations did not support it.",
+    "dropped": {
+      "unknown_document": "Removed a reference to an unknown document",
+      "quote_not_found": "Removed a quotation absent from the source",
+      "quote_too_long": "Removed an over-long quotation",
+      "duplicate": "Skipped a repeated quotation"
+    },
+    "model": "Model: {model}",
+    "older": {
+      "one": "Earlier assessment ({count})",
+      "other": "Earlier assessments ({count})"
+    },
+    "versionN": "Assessment version {n}"
+  },
+  "validation": {
+    "downgraded": "Automatic validation downgraded the result to “insufficient evidence” because no valid quotation supported the conclusion.",
+    "singleSource": "The conclusion rests on a single independent source.",
+    "conflictPresent": "The sources include both supporting and contradicting evidence.",
+    "citationsRemoved": {
+      "one": "Removed {count} quotation not found in the sources.",
+      "other": "Removed {count} quotations not found in the sources."
+    }
+  },
+  "claim": {
+    "version": "version {n}",
+    "publishedBy": "published by",
+    "deletedAccount": "[deleted account]",
+    "hidden": "Hidden by moderation",
+    "timePeriod": "Period: {period}",
+    "noAssessment": "No assessment",
+    "noAssessmentForVersion": "This version of the claim has no AI assessment yet. Earlier assessments concern different wording.",
+    "separateViews": "The three views are independent and are never summed into one result.",
+    "save": "Save",
+    "saved": "Saved",
+    "sections": "Check sections",
+    "refresh": "Research again (new evidence)",
+    "refreshConfirm": "Re-research uses the paid AI model (max. {max}) and creates a private result you can add as a new assessment version. Continue?",
+    "history": "History",
+    "versions": "Claim versions",
+    "changeReason": "Reason for change",
+    "corrections": "Corrections",
+    "noCorrections": "No corrections.",
+    "signInToParticipate": "to take part."
+  },
+  "evidence": {
+    "title": "Community evidence",
+    "independentCounts": "Accepted independent sources — supporting: {supports}, contradicting: {contradicts}, context: {context}. Copies of one source count once.",
+    "empty": "No evidence contributed yet.",
+    "add": "Add sourced evidence",
+    "added": "Thank you. The evidence awaits verification; we also check that the quotation appears in the source.",
+    "url": "Source address",
+    "quote": "Exact passage from the source",
+    "quoteHint": "Copy the exact passage — we automatically check that it appears on the page.",
+    "stance": "This passage…",
+    "explanation": "Explanation",
+    "submit": "Add evidence",
+    "status": {
+      "pending": "Awaiting verification",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "duplicate": "Duplicate"
+    },
+    "check": {
+      "pending": "checking source…",
+      "quote_found": "quotation found in source",
+      "quote_not_found": "quotation not found in source",
+      "inaccessible": "source inaccessible",
+      "skipped": "not checked (synthetic data)"
+    },
+    "reviewerNote": "Reviewer note",
+    "accept": "Accept",
+    "reject": "Reject"
+  },
+  "assertion": {
+    "title": "Who claims this",
+    "lead": "Explicit statements attributed to people, publishers or accounts. Asking or quoting is not asserting.",
+    "empty": "No statements attributed.",
+    "add": "Attribute a statement",
+    "explain": "Attributing to another person or publisher requires reviewer verification. Your own explicit claim (“I claim this”) counts toward your grade immediately.",
+    "added": "Attribution saved.",
+    "speakerKind": "Who",
+    "speakerName": "Name of person or publisher",
+    "kinds": {
+      "person": "Person",
+      "publisher": "Publisher / outlet",
+      "organisation": "Organisation",
+      "self": "Me (my account)",
+      "account": "Account"
+    },
+    "polarity": "Position",
+    "affirms": "claims it is true",
+    "denies": "claims it is false",
+    "quote": "Exact statement",
+    "sourceUrl": "Source (address)",
+    "assertedOn": "Date of statement",
+    "submit": "Save attribution",
+    "status": {
+      "pending": "awaiting verification",
+      "verified": "verified",
+      "rejected": "rejected"
+    },
+    "olderVersion": "concerns an earlier version",
+    "corrected": "corrected by the speaker",
+    "verify": "Confirm attribution",
+    "reject": "Reject attribution",
+    "recordCorrection": "Record the speaker's correction",
+    "correctionNote": "Correction",
+    "saveCorrection": "Save correction"
+  },
+  "community": {
+    "participants": {
+      "one": "{count} participant",
+      "other": "{count} participants"
+    },
+    "accountsNotPeople": "We count accounts, not people. Participants are self-selected — this is not a representative poll.",
+    "empty": "No opinions yet.",
+    "fewParticipants": "Too few participants to draw conclusions — uncertainty intervals are very wide.",
+    "distribution": "Opinion distribution",
+    "stance": "Opinion",
+    "count": "Accounts",
+    "share": "Share",
+    "interval": "Uncertainty interval",
+    "intervalNote": "95% Wilson interval — how much the share could differ with this many participants.",
+    "breakdown": "Who takes part",
+    "established": "Accounts older than {days} days: {count}",
+    "newAccounts": "New accounts: {count}",
+    "eligibleContributors": "Accounts with accepted evidence history: {count}",
+    "identityVerified": "Identity-verified accounts: {count} (feature unavailable)",
+    "notGrades": "Opinions do not affect reliability grades or reviewer decisions.",
+    "yourOpinion": "Your opinion",
+    "withdraw": "Withdraw my opinion",
+    "opinionNote": "You have one opinion per claim version. Changing it does not add participants."
+  },
+  "official": {
+    "none": "No review",
+    "noReviews": "This claim has no reviews yet. The AI assessment above is provisional.",
+    "noneListed": "none given",
+    "explain": {
+      "pending": "Awaiting reviews.",
+      "single_review": "One review. The decision affects grades only after {needed} unconflicted reviewers agree.",
+      "split": "Reviewers disagree. {needed} reviewers must agree on the outcome.",
+      "confirmed": "Confirmed by {needed} unconflicted reviewers. Affects reliability grades.",
+      "disputed": "The decision is disputed: independent review is in progress and its effect on grades is paused.",
+      "reversed": "The decision was reversed on appeal."
+    },
+    "decisionHistory": "Decision history",
+    "noEvents": "No events.",
+    "event": {
+      "review_added": "Review added",
+      "community_escalation": "The community sent the case to independent review",
+      "appeal_opened": "A reviewer opened independent review",
+      "appeal_review_added": "Appeal review added",
+      "appeal_upheld": "Appeal dismissed — decision upheld",
+      "appeal_overturned": "Appeal granted — decision reversed",
+      "created_by_appeal": "New decision after appeal"
+    }
+  },
+  "review": {
+    "open": "Add a review",
+    "openAppeal": "Add an appeal review",
+    "conflicted": "You cannot review this claim: {reasons}.",
+    "outcome": "Outcome",
+    "newOutcome": "New outcome",
+    "claimStatement": "Claim (as you understand it)",
+    "evidence": "Evidence",
+    "contrary": "Contrary evidence",
+    "sourcesHint": "One source per line: address | quotation | note (quotation and note optional).",
+    "reasoning": "Reasoning",
+    "submit": "Save review",
+    "submitAppeal": "Save appeal review",
+    "saved": "Review saved.",
+    "verdict": "Verdict",
+    "verdicts": {
+      "uphold": "Uphold the decision",
+      "overturn": "Change the decision"
+    },
+    "note": "Explanation (public)"
+  },
+  "version": {
+    "open": "Change the claim's wording",
+    "explain": "A non-material fix keeps votes and reviews. A material change creates a new version without inherited votes or reviews.",
+    "wording": "New wording",
+    "contextNote": "Context note (optional)",
+    "material": "Type of change",
+    "minor": "Non-material fix (e.g. spelling)",
+    "major": "Material change — new version",
+    "reason": "Reason (public)",
+    "submit": "Save change"
+  },
+  "appeal": {
+    "title": "Appeals",
+    "none": "No appeals.",
+    "status": {
+      "open": "In progress",
+      "upheld": "Decision upheld",
+      "overturned": "Decision changed"
+    },
+    "origin": {
+      "community_escalation": "Sent by the community",
+      "reviewer_opened": "Opened by a reviewer"
+    },
+    "reviews": "Appeal reviews: {count} ({needed} reviewers outside the original decision must agree)",
+    "pausedNote": "While the appeal is open, the decision is disputed and its effect on grades is paused."
+  },
+  "challenge": {
+    "title": "Challenges",
+    "rule": "Automatic escalation to independent review: at least {supporters} eligible accounts and {share}% of eligible voters support the challenge (trial rules).",
+    "none": "No challenges.",
+    "add": "Challenge the decision",
+    "requestReview": "Request an official review",
+    "explain": "Explain what is wrong and give at least one source. Challenges are public.",
+    "explanation": "Explanation (min. 30 characters)",
+    "evidence": "Evidence",
+    "submit": "Submit challenge",
+    "added": "Challenge added. Your support vote was recorded.",
+    "status": {
+      "open": "Open",
+      "escalated": "Sent to review",
+      "resolved": "Resolved",
+      "rejected": "Rejected"
+    },
+    "counts": "Eligible: for {supportEligible}, against {opposeEligible} · all accounts: for {supportTotal}, against {opposeTotal}",
+    "support": "Support",
+    "oppose": "Oppose",
+    "countedEligible": "Vote recorded and counted toward the threshold.",
+    "countedNotEligible": "Vote recorded, but it does not count toward automatic escalation (the account does not yet meet the eligibility criteria).",
+    "escalatedNow": "Threshold reached — the case went to independent review.",
+    "appealOpen": "An appeal is in progress — add new evidence in the discussion or as evidence.",
+    "closedNote": "Resolution",
+    "closed": {
+      "appeal_upheld": "Decision upheld on appeal",
+      "appeal_overturned": "Decision changed on appeal",
+      "decision_confirmed": "Considered in the confirmed decision"
+    },
+    "reviewerNote": "Explanation (public, min. 20 characters)",
+    "openAppeal": "Open independent review",
+    "resolve": "Mark as resolved",
+    "reject": "Reject challenge"
+  },
+  "comments": {
+    "title": "Discussion",
+    "lead": "Cite sources — addresses in a comment are recorded as sources.",
+    "empty": "No comments.",
+    "add": "Add a comment",
+    "reply": "Reply",
+    "hint": "Paste source addresses in the text. No abuse and no personal data.",
+    "submit": "Send",
+    "delete": "Delete",
+    "confirmDelete": "Delete this comment?",
+    "hidden": "[Comment hidden by moderation]",
+    "deleted": "[Comment deleted]",
+    "blockedAuthor": "Comment by someone you block (show)",
+    "sources": "Sources",
+    "olderVersion": "on an earlier version"
+  },
+  "report": {
+    "open": "Report",
+    "reason": "Reason",
+    "details": "Details (optional)",
+    "submit": "Send report",
+    "sent": "Thank you, moderators will review the report.",
+    "reasons": {
+      "spam": "Spam",
+      "harassment": "Harassment or abuse",
+      "personal_data": "Personal data",
+      "illegal": "Illegal content",
+      "fabricated_source": "Fabricated source",
+      "manipulation": "Manipulation / coordinated activity",
+      "other": "Other"
+    },
+    "targets": {
+      "claim": "Check",
+      "comment": "Comment",
+      "evidence": "Evidence",
+      "challenge": "Challenge",
+      "user": "Account"
+    },
+    "hide": "Hide content",
+    "dismiss": "Dismiss report"
+  },
+  "block": {
+    "block": "Block",
+    "unblock": "Unblock"
+  },
+  "bookmarks": {
+    "title": "Saved checks",
+    "lead": "You will be notified when the assessment, decision or wording of a saved check changes.",
+    "empty": "You have no saved checks.",
+    "savedAt": "saved"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications.",
+    "markAll": "Mark all as read",
+    "new": "New",
+    "open": "Open",
+    "kind": {
+      "research_completed": "Research completed",
+      "research_needs_clarification": "Research needs clarification",
+      "research_failed": "Research failed",
+      "claim_new_assessment": "New assessment version on a saved check",
+      "claim_new_version": "New claim version on a saved check",
+      "claim_decision": "Reviewer decision on a saved check",
+      "claim_disputed": "A decision on a saved check is disputed",
+      "claim_appeal_resolved": "Appeal resolved on a saved check",
+      "claim_correction": "Correction on a saved check",
+      "evidence_decided": "Your evidence was reviewed",
+      "comment_reply": "Reply to your comment",
+      "reviewer_invitation": "Invitation to become a reviewer",
+      "role_changed": "Your role changed",
+      "report_handled": "Your report was handled",
+      "challenge_closed": "Your challenge was resolved"
+    }
+  },
+  "invitation": {
+    "title": "Invitation to become a reviewer",
+    "twoFactorNote": "To review you must enable two-step verification in settings.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "profile": {
+    "joined": "Member since",
+    "pseudonym": "Accounts are pseudonymous. We count accounts, not people.",
+    "grade": "Reliability grade",
+    "gradeLead": "Based on this account's explicit claims checked on czytoprawda.",
+    "noAssertions": "This account has made no explicit claims.",
+    "evidence": "Evidence history",
+    "evidenceCounts": "Accepted evidence: {accepted} across {checks} checks (eligibility needs {needed} across {neededChecks}).",
+    "noEvidence": "No evidence.",
+    "published": "Published checks",
+    "noPublished": "None.",
+    "reviewing": "Reviewer role",
+    "reviewCount": {
+      "one": "{count} review",
+      "other": "{count} reviews"
+    }
+  },
+  "grade": {
+    "band": {
+      "insufficient_history": "Insufficient history",
+      "mostly_supported": "Mostly supported record",
+      "mixed": "Mixed record",
+      "frequent_inaccuracies": "Frequent inaccuracies in checked claims"
+    },
+    "share": "{share} supported ({supported} of {eligible})",
+    "scope": "The grade describes only claims checked on czytoprawda. Below {min} resolved claims no grade is given.",
+    "publisherNote": "Only claims explicitly attributed to this publisher and independently verified are graded. They may not represent its reporting overall.",
+    "sample": "Resolved claims",
+    "period": "Decision period",
+    "topics": "Topics",
+    "excluded": "Not counted",
+    "excludedDetail": "unresolved: {unresolved}, disputed (paused): {disputed}, non-factual: {nonFactual}",
+    "corrections": "Speaker corrections",
+    "decisions": "Decisions behind the grade",
+    "noItems": "No claims.",
+    "effect": {
+      "accurate": "accurate",
+      "inaccurate": "inaccurate",
+      "excluded": "not counted",
+      "paused": "paused (dispute)",
+      "unresolved": "unresolved"
+    },
+    "noPowers": "Grades grant no reviewer powers or extra voting weight."
+  },
+  "reputation": {
+    "applied": "decision applied",
+    "paused": "paused (dispute)",
+    "resumed": "resumed after appeal",
+    "reversed": "withdrawn (decision reversed)"
+  },
+  "speaker": {
+    "listTitle": "People and publishers",
+    "listLead": "People, publishers and organisations with explicitly attributed claims.",
+    "empty": "None.",
+    "verifiedAssertions": {
+      "one": "{count} verified claim",
+      "other": "{count} verified claims"
+    },
+    "gradeLead": "Based on verified, explicitly attributed claims and confirmed decisions.",
+    "events": "History of decision effects",
+    "noEvents": "No events.",
+    "seeCheck": "see the check"
+  },
+  "source": {
+    "address": "Address",
+    "publisher": "Publisher",
+    "unknown": "unknown",
+    "fingerprint": "Content fingerprint",
+    "notGraded": "Citing a source does not grade its publisher.",
+    "citedIn": "Cited in checks"
+  },
+  "settings": {
+    "title": "Account settings",
+    "signedInAs": "Signed in as @{handle}",
+    "publicProfile": "Public profile",
+    "profile": "Profile",
+    "bio": "About (public)",
+    "bioHint": "Up to 500 characters. Do not share data you don't want public.",
+    "twoFactor": "Two-step verification",
+    "twoFactorRequired": "As a reviewer or administrator you must have two-step verification enabled.",
+    "twoFactorLead": "Use an authenticator app (TOTP). Enter your password, scan the QR code and type the code from the app.",
+    "twoFactorStart": "Enable",
+    "twoFactorConfirm": "Confirm code",
+    "twoFactorOn": "Two-step verification is enabled.",
+    "twoFactorDisable": "Disable two-step verification",
+    "backupCodes": "Backup codes — store them safely (shown only once):",
+    "backupSaved": "I saved the codes",
+    "qrAlt": "QR code for the authenticator app",
+    "secretManual": "Or enter the key manually",
+    "password": "Password",
+    "currentPassword": "Current password",
+    "changePassword": "Change password",
+    "passwordChanged": "Password changed. Other sessions were signed out.",
+    "identity": "Identity verification",
+    "identityUnavailable": "Optional identity verification (e.g. mObywatel) is not available yet. An e-mail account gives full access.",
+    "blocked": "Blocked accounts",
+    "noBlocked": "You are not blocking anyone.",
+    "delete": "Delete account",
+    "deleteExplain": "Deletion is permanent. We delete private research, opinions, votes, saved checks, notifications and comment texts. Public decisions and evidence remain without a link to your account.",
+    "deleteWord": "DELETE",
+    "deleteConfirm": "Type {word} to confirm",
+    "deleteConfirmMismatch": "Type the confirmation word exactly.",
+    "deleteSubmit": "Delete account permanently",
+    "retentionLink": "What exactly is deleted →"
+  },
+  "queue": {
+    "title": "Review queue",
+    "lead": "Items where you have a conflict of interest are marked — you cannot decide them.",
+    "empty": "Empty.",
+    "claims": {
+      "one": "Claims to review ({count})",
+      "other": "Claims to review ({count})"
+    },
+    "appeals": "Open appeals ({count})",
+    "challenges": "Challenges ({count})",
+    "evidence": "Evidence to verify ({count})",
+    "assertions": "Attributions to verify ({count})",
+    "reports": "Reports ({count})",
+    "flags": "Possible manipulation signals ({count})",
+    "flagsLead": "Automatic signals to investigate, not findings. A finding needs two reviewers to agree.",
+    "reviews": {
+      "one": "{count} review",
+      "other": "{count} reviews"
+    },
+    "escalated": "urgent: sent by the community",
+    "reviewedByMe": "reviewed by me",
+    "conflict": "conflict: {reasons}",
+    "canReview": "you can review"
+  },
+  "conflict": {
+    "published_claim": "you published this check",
+    "asserting_speaker": "you made the attributed statement",
+    "added_assertion": "you added an attribution",
+    "evidence_contributor": "you contributed evidence",
+    "challenge_creator": "you challenged the decision",
+    "original_reviewer": "you reviewed the original decision",
+    "challenge_voter": "you voted in the challenge"
+  },
+  "flag": {
+    "kind": {
+      "duplicate_evidence": "Duplicate evidence",
+      "coordinated_burst": "Coordinated burst",
+      "fabricated_source": "Source without the quoted passage",
+      "limit_evasion": "Limit evasion"
+    },
+    "status": {
+      "open": "open",
+      "confirmed": "confirmed",
+      "dismissed": "dismissed"
+    },
+    "confirm": "Confirm manipulation",
+    "notConfirmed": "Not confirmed"
+  },
+  "role": {
+    "user": "User",
+    "reviewer": "Reviewer",
+    "admin": "Administrator",
+    "owner": "Owner"
+  },
+  "reviewers": {
+    "title": "Reviewers",
+    "lead": "Reviewers are the owner and invited people. Appointments and removals carry public explanations.",
+    "current": "Current",
+    "none": "No reviewers.",
+    "history": "History of changes",
+    "noHistory": "No changes.",
+    "twoFactor": "2FA enabled",
+    "noTwoFactor": "2FA disabled — cannot review"
+  },
+  "admin": {
+    "title": "Administration",
+    "budget": "Budget and costs",
+    "period": "Period",
+    "limit": "Limit (USD)",
+    "cap": "New-research stop threshold (USD)",
+    "committed": "Spent",
+    "reserved": "Reserved",
+    "available": "Available before threshold",
+    "evaluation": "Evaluation",
+    "maxPerResearch": "Max. cost per research",
+    "provider": "Provider",
+    "keyPresent": "API key set",
+    "keyMissing": "API key missing",
+    "worker": "Research worker",
+    "workerOnline": "running",
+    "workerOffline": "not responding",
+    "budgetNote": "Costs computed from usage reports and prices; the provider dashboard is authoritative. Increasing the budget requires your explicit decision.",
+    "usageByStage": "Usage by stage",
+    "calls": "Requests",
+    "newPeriod": "Approve a new budget period",
+    "budgetExplain": "No active budget. A new budget increases possible spending — approve it deliberately.",
+    "periodDays": "Period length (days)",
+    "confirmation": "Confirmation",
+    "confirmationHint": "Type exactly: APPROVE <limit> USD (e.g. APPROVE 25 USD).",
+    "approveBudget": "Approve budget",
+    "reviewers": "Reviewers",
+    "invite": "Invite",
+    "handle": "Pseudonym",
+    "explanation": "Explanation (public)",
+    "revoke": "Revoke invitation",
+    "changeRole": "Change role",
+    "newRole": "New role",
+    "misconductFlag": "Confirmed finding ID (optional)",
+    "misconductHint": "Removal for misconduct requires a finding confirmed by two reviewers.",
+    "suspensions": "Suspensions",
+    "suspensionsLead": "Up to 7 days can be applied by one administrator. Longer needs a confirmed finding. 0 days = lift suspension.",
+    "days": "Days",
+    "daysHint": "0–365",
+    "suspend": "Save",
+    "flags": "Manipulation signals",
+    "actions": "Moderation actions"
+  },
+  "corrections": {
+    "log": "Corrections log",
+    "seeCheck": "see the check"
+  },
+  "correction": {
+    "kind": {
+      "wording": "Wording change",
+      "assessment": "Assessment correction",
+      "decision_reversal": "Decision reversal",
+      "speaker_correction": "Speaker correction",
+      "attribution": "Attribution correction",
+      "reviewer_removal": "Reviewer removal"
+    }
+  },
+  "apiDocs": {
+    "title": "API (version 1)",
+    "lead": "Versioned API used by the website and future mobile apps. Full OpenAPI specification:",
+    "access": {
+      "public": "public",
+      "user": "account",
+      "reviewer": "reviewer",
+      "admin": "administrator",
+      "owner": "owner"
+    }
+  },
+  "notFound": {
+    "title": "Not found",
+    "body": "This page does not exist or you do not have access to it.",
+    "home": "Home"
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "The page could not be displayed. Other parts of the site work normally.",
+    "retry": "Try again"
+  },
+  "errors": {
+    "not_found": "Not found.",
+    "forbidden": "You don't have permission.",
+    "unauthorized": "Sign in to continue.",
+    "untrusted_origin": "A request from an untrusted origin was rejected.",
+    "internal_error": "An unexpected error occurred. Please try again.",
+    "validation_failed": "Please check the form.",
+    "invalid_transition": "This state change is not allowed.",
+    "duplicate": "This already exists.",
+    "retry_later": "The service is busy. Please try again.",
+    "invalid_json": "Invalid data.",
+    "payload_too_large": "Too much data.",
+    "rate_limited": "Action limit exceeded. Try again later.",
+    "account_suspended": "Your account is suspended — you cannot publish or participate right now.",
+    "two_factor_required": "This action requires two-step verification (Settings).",
+    "reviewer_only": "Reviewers only.",
+    "admin_only": "Administrators only.",
+    "owner_only": "Owner only.",
+    "conflict_of_interest": "Conflict of interest — you cannot decide this case.",
+    "provider_not_configured": "New research is disabled: the AI provider API key is missing.",
+    "pricing_unknown": "Unknown pricing for the configured model — research is paused.",
+    "budget_exhausted": "The spending threshold was reached — new paid research is paused. Existing checks work normally.",
+    "budget_period_missing": "No approved budget — new paid research is paused (run npm run local:setup).",
+    "evaluation_budget_exhausted": "The evaluation budget is used up.",
+    "idempotency_key_required": "Missing idempotency key.",
+    "idempotency_conflict": "Idempotency key conflict.",
+    "invalid_url": "Invalid address (http/https only).",
+    "input_too_short": "The text is too short.",
+    "invalid_answer": "Invalid answer.",
+    "not_awaiting_clarification": "The research is not waiting for clarification.",
+    "not_retryable": "This research cannot be retried.",
+    "not_cancellable": "This research cannot be cancelled.",
+    "state_changed": "The state changed meanwhile. Refresh the page.",
+    "research_not_completed": "The research is not completed.",
+    "research_without_assessment": "The research has no result to publish.",
+    "invalid_topic": "Invalid topic.",
+    "refresh_not_allowed": "Re-research can be requested by the publisher or a reviewer.",
+    "claim_not_found": "Check not found.",
+    "claim_hidden": "The check is hidden.",
+    "invalid_stance": "Invalid choice.",
+    "invalid_comment": "A comment must have 2 to 5000 characters.",
+    "blocked_by_author": "The comment's author has blocked you.",
+    "invalid_quote": "The quotation has an invalid length.",
+    "invalid_explanation": "The explanation has an invalid length.",
+    "evidence_already_submitted": "You already added this source for this version.",
+    "evidence_already_decided": "The evidence already has this status.",
+    "explanation_required": "An explanation is required.",
+    "challenge_needs_explanation": "A challenge needs an explanation (min. 30 characters).",
+    "challenge_needs_evidence": "A challenge needs at least one source.",
+    "appeal_already_open": "An appeal against this decision is already open.",
+    "challenge_closed": "The challenge is closed.",
+    "no_decision_to_appeal": "There is no decision to appeal.",
+    "decision_not_confirmed": "The decision is not confirmed.",
+    "decision_not_disputed": "The decision is not disputed.",
+    "escalated_challenge_cannot_be_rejected": "An escalated challenge cannot be rejected.",
+    "resolve_through_appeal": "This challenge is resolved by its appeal.",
+    "decision_closed": "The decision is closed — you can challenge it.",
+    "decision_missing": "No decision.",
+    "already_reviewed": "You already reviewed this case.",
+    "review_needs_evidence": "A factual outcome needs sources.",
+    "invalid_claim_statement": "Fill in the claim.",
+    "invalid_reasoning": "Reasoning must have at least 20 characters.",
+    "invalid_verdict": "Invalid verdict.",
+    "uphold_must_keep_outcome": "Upholding keeps the decision's outcome.",
+    "overturn_must_change_outcome": "Changing the decision requires a different outcome.",
+    "appeal_closed": "The appeal is closed.",
+    "assertion_already_decided": "The attribution was already decided.",
+    "invalid_speaker": "Give the name of the person or publisher.",
+    "invalid_wording": "Wording must have 5 to 2000 characters.",
+    "wording_unchanged": "The wording did not change.",
+    "already_reported": "You already reported this.",
+    "cannot_report_own_content": "You cannot report your own content.",
+    "report_closed": "The report is closed.",
+    "cannot_hide_target": "This item cannot be hidden.",
+    "cannot_block_self": "You cannot block yourself.",
+    "flag_closed": "The signal is closed.",
+    "invalid_duration": "Invalid duration.",
+    "cannot_suspend_self": "You cannot suspend yourself.",
+    "cannot_suspend_owner": "The owner cannot be suspended.",
+    "long_suspension_needs_confirmed_finding": "Suspensions over 7 days require a finding confirmed by two reviewers.",
+    "misconduct_needs_confirmed_finding": "Removal for misconduct requires a confirmed finding.",
+    "user_not_found": "Account not found.",
+    "already_privileged": "This account already has privileges.",
+    "invitation_pending": "An invitation is already pending.",
+    "invitation_closed": "The invitation is closed.",
+    "cannot_change_own_role": "You cannot change your own role.",
+    "owner_role_fixed": "The owner role cannot be changed.",
+    "use_invitation": "Reviewers are appointed by invitation.",
+    "role_unchanged": "The role did not change.",
+    "invalid_locale": "Invalid language.",
+    "cap_above_limit": "The threshold cannot exceed the limit.",
+    "confirmation_mismatch": "The confirmation does not match.",
+    "period_active": "A budget period is already active.",
+    "owner_cannot_delete": "The owner account cannot be deleted.",
+    "deadline_exceeded": "The time limit was exceeded."
+  }
+}

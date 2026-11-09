@@ -1,0 +1,58 @@
+{
+  "name": "czytoprawda",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Polish-first platform for investigating factual claims, comparing evidence with community opinion, and showing transparent reliability histories.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "worker": "tsx src/worker/index.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "local:setup": "tsx scripts/local-setup.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:e2e": "playwright test",
+    "eval:research": "tsx scripts/eval-research.ts"
+  },
+  "dependencies": {
+    "@better-auth/drizzle-adapter": "1.7.18",
+    "@mozilla/readability": "0.6.0",
+    "better-auth": "1.7.18",
+    "drizzle-orm": "0.45.4",
+    "ipaddr.js": "2.5.0",
+    "linkedom": "0.18.15",
+    "next": "16.4.5",
+    "nodemailer": "10.4.0",
+    "openai": "7.54.0",
+    "pg": "8.23.1",
+    "pg-boss": "12.38.1",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsx": "4.23.15",
+    "unpdf": "2.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@playwright/test": "1.65.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.2",
+    "@types/nodemailer": "8.0.2",
+    "@types/pg": "8.23.1",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "drizzle-kit": "0.31.11",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.0"
+  }
+}

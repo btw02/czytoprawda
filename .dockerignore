@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.env
+.env.*
+backups
+test-results
+playwright-report
+eval/results
+caddy-data
+.claude

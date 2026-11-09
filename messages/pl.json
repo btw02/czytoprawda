@@ -1,0 +1,1120 @@
+{
+  "nav": {
+    "skip": "Przejdź do treści",
+    "main": "Główna nawigacja",
+    "menu": "Menu",
+    "feed": "Aktualności",
+    "ask": "Zapytaj",
+    "research": "Moje badania",
+    "bookmarks": "Zapisane",
+    "review": "Recenzja",
+    "admin": "Administracja",
+    "notifications": "Powiadomienia",
+    "unread": "nieprzeczytane",
+    "signIn": "Zaloguj się",
+    "signOut": "Wyloguj",
+    "register": "Załóż konto"
+  },
+  "footer": {
+    "methodology": "Metodologia",
+    "ownership": "Własność i finansowanie",
+    "corrections": "Polityka korekt",
+    "privacy": "Prywatność i przechowywanie danych",
+    "reviewers": "Recenzenci",
+    "speakers": "Osoby i wydawcy",
+    "api": "API",
+    "tagline": "Dowody, opinia społeczności i oficjalna recenzja — zawsze osobno. Instancja lokalna do oceny."
+  },
+  "ui": {
+    "working": "Trwa…",
+    "save": "Zapisz",
+    "saved": "Zapisano.",
+    "offline": "Jesteś offline. Możesz przeglądać wczytane strony; wysyłanie jest wstrzymane do czasu odzyskania połączenia.",
+    "offlineAction": "Brak połączenia z internetem — nic nie zostało wysłane. Spróbuj ponownie po odzyskaniu połączenia.",
+    "updateAvailable": "Dostępna jest nowa wersja aplikacji.",
+    "updateNow": "Odśwież teraz",
+    "loading": "Wczytywanie…"
+  },
+  "search": {
+    "label": "Szukaj sprawdzeń",
+    "placeholder": "Szukaj sprawdzonych twierdzeń…",
+    "submit": "Szukaj",
+    "title": "Wyszukiwanie",
+    "hint": "Wpisz słowa z twierdzenia. Wyszukiwanie toleruje brak polskich znaków i odmianę wyrazów.",
+    "claims": {
+      "one": "{count} sprawdzenie",
+      "few": "{count} sprawdzenia",
+      "many": "{count} sprawdzeń",
+      "other": "{count} sprawdzenia"
+    },
+    "noClaims": "Nie znaleziono opublikowanych sprawdzeń.",
+    "askInstead": "Zleć nowe badanie",
+    "sources": "Źródła"
+  },
+  "home": {
+    "title": "Sprawdź, co mówią dowody",
+    "lead": "Zadaj pytanie, wklej twierdzenie albo link do artykułu. Zobaczysz dowody, opinię społeczności i oficjalną recenzję — każde osobno.",
+    "searchPlaceholder": "Np. „Kopernik urodził się w Toruniu”",
+    "askCta": "Zleć nowe badanie →",
+    "viewsTitle": "Trzy oddzielne spojrzenia",
+    "noTruthPercentage": "Nie łączymy tych spojrzeń w jeden „procent prawdy”. Każde ma własne źródła, zasady i ograniczenia.",
+    "latest": "Najnowsze",
+    "moreFeed": "Wszystkie aktualności →"
+  },
+  "views": {
+    "evidence": {
+      "title": "Dowody i ocena AI",
+      "short": "Dowody",
+      "description": "Wstępna ocena wykonana automatycznie na podstawie pobranych źródeł — z cytatami, dowodami przeciwnymi, ograniczeniami i datą."
+    },
+    "community": {
+      "title": "Opinia społeczności",
+      "short": "Społeczność",
+      "description": "Co sądzą uczestnicy. Liczymy konta, nie osoby. Opinie nie zmieniają ocen wiarygodności ani decyzji recenzentów."
+    },
+    "official": {
+      "title": "Oficjalna recenzja",
+      "short": "Recenzja",
+      "description": "Decyzje recenzentów z uzasadnieniem i źródłami. Wpływają na oceny dopiero po zgodzie dwóch niezależnych recenzentów."
+    }
+  },
+  "outcome": {
+    "supported": "Potwierdzone",
+    "contradicted": "Sprzeczne z dowodami",
+    "misleading": "Brak kontekstu / wprowadza w błąd",
+    "insufficient": "Za mało dowodów",
+    "not_checkable": "Obecnie nie do sprawdzenia"
+  },
+  "opinion": {
+    "supported": "Prawdziwe",
+    "contradicted": "Nieprawdziwe",
+    "misleading": "Wprowadza w błąd",
+    "insufficient": "Za mało dowodów",
+    "unsure": "Nie wiem"
+  },
+  "decision": {
+    "pending": "Oczekuje na recenzję",
+    "single_review": "Jedna recenzja (niepotwierdzona)",
+    "split": "Recenzenci się nie zgadzają",
+    "confirmed": "Potwierdzona przez dwóch recenzentów",
+    "disputed": "Sporna — trwa niezależna recenzja",
+    "reversed": "Odwrócona"
+  },
+  "topic": {
+    "politics": "Polityka",
+    "economy": "Gospodarka",
+    "health": "Zdrowie",
+    "science": "Nauka",
+    "history": "Historia",
+    "society": "Społeczeństwo",
+    "environment": "Środowisko",
+    "technology": "Technologia",
+    "law": "Prawo",
+    "international": "Świat",
+    "sport": "Sport",
+    "culture": "Kultura",
+    "other": "Inne"
+  },
+  "synthetic": {
+    "short": "Dane syntetyczne",
+    "data": "DANE SYNTETYCZNE — rekord demonstracyjny lub testowy. Nie opisuje rzeczywistego sprawdzenia.",
+    "provider": "WYNIK SYNTETYCZNY — wygenerowany przez testowego dostawcę bez rzeczywistego wyszukiwania. Służy wyłącznie do testów oprogramowania."
+  },
+  "feed": {
+    "title": "Aktualności",
+    "description": "Chronologicznie: nowe publikacje, oceny, decyzje, odwołania i korekty. Bez personalizacji.",
+    "empty": "Nic tu jeszcze nie ma.",
+    "older": "Starsze →",
+    "aiOutcome": "Ocena AI:",
+    "officialOutcome": "Decyzja recenzentów:",
+    "kind": {
+      "claim_published": "Opublikowano sprawdzenie",
+      "assessment_added": "Nowa wersja oceny",
+      "version_created": "Nowa wersja twierdzenia",
+      "decision_confirmed": "Decyzja potwierdzona",
+      "decision_disputed": "Decyzja zakwestionowana",
+      "appeal_resolved": "Rozstrzygnięto odwołanie",
+      "correction_published": "Korekta"
+    }
+  },
+  "auth": {
+    "email": "Adres e-mail",
+    "emailHint": "Niepubliczny. Służy do weryfikacji i odzyskiwania dostępu.",
+    "handle": "Pseudonim publiczny",
+    "handleHint": "3–30 znaków: litery, cyfry, _ . -. Widoczny przy Twoich wpisach. Nie podawaj imienia i nazwiska, jeśli nie chcesz.",
+    "password": "Hasło",
+    "passwordHint": "Co najmniej 10 znaków.",
+    "passwordRepeat": "Powtórz hasło",
+    "newPassword": "Nowe hasło",
+    "register": {
+      "title": "Załóż konto",
+      "lead": "Konto pozwala zlecać badania, publikować sprawdzenia i uczestniczyć w dyskusji.",
+      "consent": "Zakładając konto, akceptujesz zasady opisane w metodologii i polityce prywatności.",
+      "submit": "Załóż konto",
+      "sent": "Wysłaliśmy link weryfikacyjny na adres {email}. Otwórz go, aby aktywować konto (lokalnie: skrzynka Mailpit)."
+    },
+    "login": {
+      "title": "Zaloguj się",
+      "lead": "Zaloguj się adresem e-mail i hasłem.",
+      "submit": "Zaloguj się",
+      "forgot": "Nie pamiętasz hasła?",
+      "noAccount": "Załóż konto",
+      "resend": "Wyślij ponownie link weryfikacyjny"
+    },
+    "verify": {
+      "title": "Weryfikacja adresu e-mail",
+      "lead": "Nie dotarł link? Wyślemy nowy.",
+      "submit": "Wyślij link",
+      "sent": "Jeśli konto istnieje i nie jest zweryfikowane, wysłaliśmy nowy link."
+    },
+    "forgot": {
+      "title": "Odzyskiwanie hasła",
+      "lead": "Podaj adres e-mail konta. Wyślemy link do ustawienia nowego hasła.",
+      "submit": "Wyślij link",
+      "sent": "Jeśli konto istnieje, wysłaliśmy link do zmiany hasła. Link jest ważny godzinę."
+    },
+    "reset": {
+      "title": "Nowe hasło",
+      "lead": "Ustaw nowe hasło. Wszystkie dotychczasowe sesje zostaną wylogowane.",
+      "submit": "Ustaw hasło",
+      "done": "Hasło zmienione."
+    },
+    "twoFactor": {
+      "title": "Weryfikacja dwuetapowa",
+      "lead": "Wpisz kod z aplikacji uwierzytelniającej.",
+      "code": "Kod z aplikacji",
+      "backupCode": "Kod zapasowy",
+      "submit": "Potwierdź",
+      "useBackup": "Użyj kodu zapasowego",
+      "useApp": "Użyj aplikacji"
+    },
+    "welcome": {
+      "title": "Witaj w czytoprawda",
+      "verified": "Adres e-mail potwierdzony. Jesteś zalogowany jako @{handle}.",
+      "verifiedSignIn": "Adres e-mail potwierdzony. Możesz się zalogować."
+    },
+    "errors": {
+      "INVALID_EMAIL_OR_PASSWORD": "Nieprawidłowy e-mail lub hasło.",
+      "EMAIL_NOT_VERIFIED": "Adres e-mail nie jest jeszcze potwierdzony. Wysłaliśmy nowy link weryfikacyjny.",
+      "USER_ALREADY_EXISTS": "Konto z tym adresem już istnieje.",
+      "USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL": "Konto z tym adresem już istnieje.",
+      "PASSWORD_TOO_SHORT": "Hasło jest za krótkie (min. 10 znaków).",
+      "PASSWORD_TOO_LONG": "Hasło jest za długie.",
+      "INVALID_EMAIL": "Nieprawidłowy adres e-mail.",
+      "INVALID_PASSWORD": "Nieprawidłowe hasło.",
+      "INVALID_HANDLE": "Pseudonim może mieć 3–30 znaków: litery, cyfry, _ . -",
+      "HANDLE_TAKEN": "Ten pseudonim jest zajęty.",
+      "INVALID_TOKEN": "Link jest nieprawidłowy lub wygasł.",
+      "TOKEN_EXPIRED": "Link wygasł.",
+      "PASSWORD_MISMATCH": "Hasła nie są takie same.",
+      "INVALID_CODE": "Nieprawidłowy kod.",
+      "INVALID_BACKUP_CODE": "Nieprawidłowy kod zapasowy.",
+      "INVALID_TWO_FACTOR_COOKIE": "Sesja logowania wygasła. Zaloguj się ponownie.",
+      "ACCOUNT_TEMPORARILY_LOCKED": "Zbyt wiele prób. Konto jest tymczasowo zablokowane.",
+      "TOO_MANY_ATTEMPTS_REQUEST_NEW_CODE": "Zbyt wiele prób.",
+      "SESSION_NOT_FRESH": "Ze względów bezpieczeństwa zaloguj się ponownie.",
+      "OWNER_CANNOT_DELETE": "Konta właściciela nie można usunąć."
+    }
+  },
+  "mail": {
+    "verify": {
+      "subject": "Potwierdź adres e-mail — czytoprawda",
+      "body": "Aby aktywować konto w czytoprawda, otwórz link (ważny 24 godziny):"
+    },
+    "reset": {
+      "subject": "Zmiana hasła — czytoprawda",
+      "body": "Aby ustawić nowe hasło, otwórz link (ważny 1 godzinę):"
+    },
+    "delete": {
+      "subject": "Usunięcie konta — czytoprawda",
+      "body": "Aby potwierdzić usunięcie konta, otwórz link:"
+    },
+    "ignore": "Jeśli to nie Ty, zignoruj tę wiadomość."
+  },
+  "ask": {
+    "title": "Zleć badanie",
+    "lead": "Badanie jest prywatne. Zobaczysz postęp i wynik; opublikujesz go dopiero, jeśli zechcesz.",
+    "kind": "Co chcesz sprawdzić?",
+    "kinds": {
+      "question": "Pytanie",
+      "statement": "Twierdzenie",
+      "url": "Link do artykułu"
+    },
+    "textLabel": "Treść",
+    "urlLabel": "Adres artykułu",
+    "hints": {
+      "question": "Np. „Czy Polska przystąpiła do NATO w 2004 roku?” Pytanie nie oznacza poparcia tezy.",
+      "statement": "Jedno konkretne twierdzenie o faktach, najlepiej z datą i miejscem.",
+      "url": "Sprawdzimy jedno główne twierdzenie z artykułu i wskażemy, które to było."
+    },
+    "similar": "Podobne opublikowane sprawdzenia — może odpowiedź już istnieje:",
+    "privacy": "Treść zostanie wysłana do dostawcy AI w celu przeprowadzenia badania (szczegóły: Prywatność).",
+    "submit": "Rozpocznij badanie",
+    "notePrivate": "Twoje pytanie nie staje się publiczne. Publikacja ujawnia tylko zinterpretowane twierdzenie i wynik.",
+    "noteArticle": "Z artykułu sprawdzamy jedno twierdzenie — nie obiecujemy sprawdzenia wszystkich.",
+    "noteCost": "Każde nowe badanie korzysta z płatnego modelu AI (maks. {max}). Powtórzone pytanie zwraca Twój wcześniejszy wynik bez kosztów."
+  },
+  "research": {
+    "listTitle": "Moje badania",
+    "listLead": "Prywatna historia Twoich badań. Widzisz ją tylko Ty.",
+    "listEmpty": "Nie masz jeszcze badań.",
+    "private": "Prywatne",
+    "published": "Opublikowane",
+    "cost": "koszt",
+    "yourInput": "Twoje zapytanie (prywatne)",
+    "inputPrivate": "Ta treść nie zostanie opublikowana.",
+    "progress": "Postęp",
+    "reusedOwn": "To samo pytanie badałeś niedawno — pokazujemy wcześniejszy wynik bez ponownych kosztów. Aby zbadać ponownie, użyj odświeżenia po publikacji lub zmień treść.",
+    "deadline": "limit czasu: {time}",
+    "workerOffline": "Usługa badań (worker) nie odpowiada. Zlecenie poczeka; jeśli nie ruszy przed upływem limitu czasu, zostanie oznaczone jako nieudane.",
+    "pollError": "Nie udało się odświeżyć statusu. Ponawiamy…",
+    "stage": {
+      "queued": "W kolejce",
+      "interpreting": "Interpretacja twierdzenia",
+      "researching": "Wyszukiwanie źródeł",
+      "retrieving": "Pobieranie dokumentów",
+      "assessing": "Ocena dowodów",
+      "validating": "Walidacja cytatów"
+    },
+    "stageState": {
+      "done": "zakończone",
+      "active": "w toku",
+      "waiting": "oczekuje"
+    },
+    "status": {
+      "queued": "W kolejce",
+      "interpreting": "Interpretacja",
+      "needs_clarification": "Wymaga doprecyzowania",
+      "researching": "Wyszukiwanie",
+      "retrieving": "Pobieranie",
+      "assessing": "Ocena",
+      "validating": "Walidacja",
+      "completed": "Zakończone",
+      "failed": "Nieudane",
+      "interrupted": "Przerwane",
+      "cancelled": "Anulowane"
+    },
+    "clarifyTitle": "Doprecyzuj, o co chodzi",
+    "clarifyOther": "Inaczej (wpiszę)",
+    "clarifyAnswer": "Twoja odpowiedź",
+    "clarifySubmit": "Kontynuuj badanie",
+    "clarificationExpired": "Badanie anulowane — nie otrzymaliśmy doprecyzowania w wyznaczonym czasie.",
+    "cancelled": "Badanie anulowane.",
+    "retry": "Spróbuj ponownie",
+    "cancel": "Anuluj",
+    "interruptedWarning": "Poprzednie zapytanie do dostawcy AI zostało przerwane i mogło zostać naliczone. Policzyliśmy je po koszcie maksymalnym. Ponowienie może kosztować ponownie (do {max}).",
+    "error": {
+      "provider_error": "Dostawca AI zwrócił błąd. Istniejące strony działają normalnie; możesz spróbować ponownie później.",
+      "provider_auth": "Dostawca AI odrzucił klucz API. Sprawdź konfigurację OPENAI_API_KEY.",
+      "provider_bad_request": "Dostawca AI odrzucił zapytanie.",
+      "provider_rate_limited": "Dostawca AI ogranicza liczbę zapytań. Spróbuj za kilka minut.",
+      "provider_invalid_json": "Dostawca AI zwrócił niepoprawną odpowiedź.",
+      "provider_incomplete": "Odpowiedź dostawcy AI była niepełna (przekroczony limit długości).",
+      "provider_not_configured": "Badania są wyłączone: brak klucza API dostawcy AI (OPENAI_API_KEY).",
+      "uncertain_provider_call": "Przerwano zapytanie do dostawcy AI w trakcie i nie wiemy, czy zostało wykonane. Nie powtarzamy go automatycznie.",
+      "connection_or_timeout": "Połączenie z dostawcą AI zostało przerwane lub przekroczyło czas.",
+      "aborted": "Badanie przerwano (limit czasu lub zatrzymanie usługi).",
+      "unexpected_error": "Nieoczekiwany błąd podczas zapytania.",
+      "internal_error": "Wystąpił błąd wewnętrzny.",
+      "deadline_exceeded": "Badanie przekroczyło limit czasu.",
+      "budget_exhausted": "Osiągnięto limit wydatków — nowe płatne badania są wstrzymane.",
+      "budget_period_missing": "Brak zatwierdzonego budżetu — płatne badania są wstrzymane.",
+      "evaluation_budget_exhausted": "Wyczerpano część budżetu przeznaczoną na ewaluację.",
+      "pricing_unknown": "Nieznany cennik skonfigurowanego modelu — badania są wstrzymane.",
+      "invalid_assessment": "Ocena nie przeszła walidacji struktury.",
+      "article_blocked": "Adres artykułu jest niedozwolony (np. sieć lokalna).",
+      "article_inaccessible": "Nie udało się pobrać artykułu.",
+      "article_too_large": "Artykuł jest zbyt duży.",
+      "article_unsupported": "Nieobsługiwany format artykułu (obsługujemy HTML i PDF z tekstem).",
+      "article_timeout": "Pobieranie artykułu przekroczyło limit czasu.",
+      "article_error": "Błąd podczas pobierania artykułu.",
+      "claim_not_found": "Nie znaleziono sprawdzenia."
+    },
+    "interpretation": "Interpretacja",
+    "investigatedClaim": "Badane twierdzenie",
+    "claimKind": "Rodzaj",
+    "timePeriod": "Okres",
+    "otherClaims": "Inne twierdzenia z artykułu, których nie sprawdzano:",
+    "kind": {
+      "factual": "Twierdzenie o faktach",
+      "opinion": "Opinia",
+      "prediction": "Prognoza",
+      "vague": "Zbyt ogólne",
+      "question_without_claim": "Pytanie bez twierdzenia"
+    },
+    "result": "Wynik",
+    "sourcesTitle": {
+      "one": "Znalezione źródło ({count})",
+      "few": "Znalezione źródła ({count})",
+      "many": "Znalezione źródła ({count})",
+      "other": "Znalezione źródła ({count})"
+    },
+    "fetch": {
+      "ok": "pobrano",
+      "inaccessible": "niedostępne",
+      "blocked": "zablokowane (bezpieczeństwo)",
+      "too_large": "zbyt duże",
+      "unsupported": "nieobsługiwany format",
+      "timeout": "przekroczony czas",
+      "error": "błąd pobierania"
+    },
+    "usage": "Zużycie i koszt",
+    "usageCols": {
+      "stage": "Etap",
+      "status": "Status",
+      "tokens": "Tokeny (wejście/wyjście)",
+      "searches": "Wyszukiwania",
+      "time": "Czas",
+      "cost": "Koszt"
+    },
+    "callStatus": {
+      "started": "w toku",
+      "succeeded": "wykonane",
+      "failed": "błąd",
+      "uncertain": "niepewne"
+    },
+    "reserved": "zarezerwowano {amount}",
+    "totalCost": "Łączny zmierzony koszt: {amount}",
+    "costNote": "Koszty wyliczone z raportu zużycia i cennika dostawcy (bez podatków). * = zapytanie o niepewnym wyniku liczone po koszcie maksymalnym. Wiążące są kwoty w panelu dostawcy.",
+    "publishedAt": "To badanie jest opublikowane.",
+    "openPublic": "Otwórz publiczne sprawdzenie →",
+    "event": {
+      "queued": "W kolejce",
+      "clarified": "Otrzymano doprecyzowanie",
+      "retried": "Ponowiono",
+      "cancelled": "Anulowano",
+      "interpreting": "Interpretacja",
+      "needsClarification": "Potrzebne doprecyzowanie",
+      "researching": "Wyszukiwanie",
+      "retrieving": "Pobieranie",
+      "assessing": "Ocena",
+      "validating": "Walidacja",
+      "completed": "Zakończono",
+      "interrupted": "Przerwano",
+      "failed": "Niepowodzenie",
+      "deadline": "Przekroczono limit czasu",
+      "clarificationExpired": "Wygasło oczekiwanie na doprecyzowanie"
+    }
+  },
+  "publish": {
+    "title": "Opublikuj i zapytaj społeczność",
+    "refreshTitle": "Dodaj jako nową wersję oceny",
+    "lead": "Publikacja jest świadoma i jednorazowa. Sprawdź podgląd tego, co stanie się publiczne.",
+    "previewTitle": "Podgląd publikacji",
+    "willPublishClaim": "Twierdzenie",
+    "willPublishAssessment": "Ocena AI z uzasadnieniem, ograniczeniami i datą",
+    "willPublishSources": {
+      "one": "{count} cytowane źródło",
+      "few": "{count} cytowane źródła",
+      "many": "{count} cytowanych źródeł",
+      "other": "{count} cytowanego źródła"
+    },
+    "willPublishHandle": "Informacja, że opublikował(a) @{handle}",
+    "staysPrivate": "Pozostaje prywatne: Twoje pierwotne pytanie, przebieg badania, koszty i adres e-mail.",
+    "topic": "Temat",
+    "attribute": "Ktoś wyraźnie wygłosił to twierdzenie — chcę to przypisać",
+    "assertionLegend": "Przypisanie wypowiedzi",
+    "assertionExplain": "Przypisanie wpływa na ocenę wiarygodności tej osoby lub wydawcy dopiero po weryfikacji przez recenzenta. Podaj dosłowny cytat i źródło.",
+    "submit": "Opublikuj i zapytaj społeczność"
+  },
+  "assessment": {
+    "provisional": "Wstępna",
+    "asOf": "Stan na",
+    "conflicts": "Sprzeczne dowody",
+    "stance": {
+      "supports": "Dowody popierające",
+      "contradicts": "Dowody przeczące",
+      "context": "Kontekst"
+    },
+    "independentSources": {
+      "one": "{count} niezależne źródło",
+      "few": "{count} niezależne źródła",
+      "many": "{count} niezależnych źródeł",
+      "other": "{count} niezależnego źródła"
+    },
+    "translation": "Tłumaczenie (maszynowe)",
+    "published": "opublikowano",
+    "retrieved": "pobrano",
+    "noCitations": "Brak cytatów, które przeszły walidację.",
+    "limitations": "Ograniczenia",
+    "validation": "Jak sprawdziliśmy tę ocenę",
+    "validationExplain": "Każdy cytat porównaliśmy z pobranym tekstem; zmyślone cytaty usuwamy. Kopie tego samego tekstu liczymy jako jedno źródło. Walidacja nie dowodzi, że interpretacja jest trafna.",
+    "validIndependent": "Niezależne źródła w poprawnych cytatach: popierające {supports}, przeczące {contradicts}.",
+    "downgradedFrom": "Wynik obniżony z „{from}”, bo cytaty go nie potwierdziły.",
+    "dropped": {
+      "unknown_document": "Usunięto odwołanie do nieznanego dokumentu",
+      "quote_not_found": "Usunięto cytat nieobecny w źródle",
+      "quote_too_long": "Usunięto zbyt długi cytat",
+      "duplicate": "Pominięto powtórzony cytat"
+    },
+    "model": "Model: {model}",
+    "older": {
+      "one": "Wcześniejsza ocena ({count})",
+      "few": "Wcześniejsze oceny ({count})",
+      "many": "Wcześniejsze oceny ({count})",
+      "other": "Wcześniejsze oceny ({count})"
+    },
+    "versionN": "Wersja oceny {n}"
+  },
+  "validation": {
+    "downgraded": "Automatyczna walidacja obniżyła wynik do „za mało dowodów”, bo żaden poprawny cytat nie potwierdził wniosku.",
+    "singleSource": "Wniosek opiera się na jednym niezależnym źródle.",
+    "conflictPresent": "Wśród źródeł są dowody popierające i przeczące.",
+    "citationsRemoved": {
+      "one": "Usunięto {count} cytat, którego nie znaleziono w źródłach.",
+      "few": "Usunięto {count} cytaty, których nie znaleziono w źródłach.",
+      "many": "Usunięto {count} cytatów, których nie znaleziono w źródłach.",
+      "other": "Usunięto {count} cytatu, których nie znaleziono w źródłach."
+    }
+  },
+  "claim": {
+    "version": "wersja {n}",
+    "publishedBy": "opublikował(a)",
+    "deletedAccount": "[konto usunięte]",
+    "hidden": "Ukryte przez moderację",
+    "timePeriod": "Okres: {period}",
+    "noAssessment": "Brak oceny",
+    "noAssessmentForVersion": "Ta wersja twierdzenia nie ma jeszcze oceny AI. Wcześniejsze oceny dotyczą innego brzmienia.",
+    "separateViews": "Trzy spojrzenia są niezależne i nie sumują się w jeden wynik.",
+    "save": "Zapisz",
+    "saved": "Zapisane",
+    "sections": "Sekcje sprawdzenia",
+    "refresh": "Zbadaj ponownie (nowe dowody)",
+    "refreshConfirm": "Ponowne badanie korzysta z płatnego modelu AI (maks. {max}) i tworzy prywatny wynik, który możesz dodać jako nową wersję oceny. Kontynuować?",
+    "history": "Historia",
+    "versions": "Wersje twierdzenia",
+    "changeReason": "Powód zmiany",
+    "corrections": "Korekty",
+    "noCorrections": "Brak korekt.",
+    "signInToParticipate": "aby wziąć udział."
+  },
+  "evidence": {
+    "title": "Dowody od społeczności",
+    "independentCounts": "Przyjęte niezależne źródła — popierające: {supports}, przeczące: {contradicts}, kontekst: {context}. Kopie tego samego źródła liczymy raz.",
+    "empty": "Nikt jeszcze nie dodał dowodów.",
+    "add": "Dodaj dowód ze źródłem",
+    "added": "Dziękujemy. Dowód czeka na weryfikację; sprawdzimy też, czy cytat występuje w źródle.",
+    "url": "Adres źródła",
+    "quote": "Dosłowny fragment ze źródła",
+    "quoteHint": "Skopiuj dokładny fragment — automatycznie sprawdzimy, czy występuje na stronie.",
+    "stance": "Ten fragment…",
+    "explanation": "Wyjaśnienie",
+    "submit": "Dodaj dowód",
+    "status": {
+      "pending": "Czeka na weryfikację",
+      "accepted": "Przyjęty",
+      "rejected": "Odrzucony",
+      "duplicate": "Duplikat"
+    },
+    "check": {
+      "pending": "sprawdzanie źródła…",
+      "quote_found": "cytat znaleziony w źródle",
+      "quote_not_found": "cytatu nie znaleziono w źródle",
+      "inaccessible": "źródło niedostępne",
+      "skipped": "nie sprawdzano (dane syntetyczne)"
+    },
+    "reviewerNote": "Uwaga recenzenta",
+    "accept": "Przyjmij",
+    "reject": "Odrzuć"
+  },
+  "assertion": {
+    "title": "Kto to twierdzi",
+    "lead": "Wyraźne wypowiedzi przypisane osobom, wydawcom lub kontom. Pytanie lub cytowanie nie jest twierdzeniem.",
+    "empty": "Nie przypisano wypowiedzi.",
+    "add": "Przypisz wypowiedź",
+    "explain": "Przypisanie innej osobie lub wydawcy wymaga weryfikacji recenzenta. Własne twierdzenie („ja to twierdzę”) jest liczone do Twojej oceny od razu.",
+    "added": "Zapisano przypisanie.",
+    "speakerKind": "Kto",
+    "speakerName": "Nazwa osoby lub wydawcy",
+    "kinds": {
+      "person": "Osoba",
+      "publisher": "Wydawca / medium",
+      "organisation": "Organizacja",
+      "self": "Ja (moje konto)",
+      "account": "Konto"
+    },
+    "polarity": "Stanowisko",
+    "affirms": "twierdzi, że to prawda",
+    "denies": "twierdzi, że to nieprawda",
+    "quote": "Dosłowna wypowiedź",
+    "sourceUrl": "Źródło (adres)",
+    "assertedOn": "Data wypowiedzi",
+    "submit": "Zapisz przypisanie",
+    "status": {
+      "pending": "czeka na weryfikację",
+      "verified": "zweryfikowane",
+      "rejected": "odrzucone"
+    },
+    "olderVersion": "dotyczy wcześniejszej wersji",
+    "corrected": "skorygowane przez autora",
+    "verify": "Potwierdź przypisanie",
+    "reject": "Odrzuć przypisanie",
+    "recordCorrection": "Zapisz korektę autora wypowiedzi",
+    "correctionNote": "Korekta",
+    "saveCorrection": "Zapisz korektę"
+  },
+  "community": {
+    "participants": {
+      "one": "{count} uczestnik",
+      "few": "{count} uczestników",
+      "many": "{count} uczestników",
+      "other": "{count} uczestnika"
+    },
+    "accountsNotPeople": "Liczymy konta, a nie osoby. Uczestnicy sami się wybierają — to nie jest sondaż reprezentatywny.",
+    "empty": "Nikt jeszcze nie wyraził opinii.",
+    "fewParticipants": "Za mało uczestników, by wyciągać wnioski — przedziały niepewności są bardzo szerokie.",
+    "distribution": "Rozkład opinii",
+    "stance": "Opinia",
+    "count": "Konta",
+    "share": "Udział",
+    "interval": "Przedział niepewności",
+    "intervalNote": "Przedział Wilsona 95% — pokazuje, jak bardzo udział mógłby się różnić przy tej liczbie uczestników.",
+    "breakdown": "Kto uczestniczy",
+    "established": "Konta starsze niż {days} dni: {count}",
+    "newAccounts": "Nowe konta: {count}",
+    "eligibleContributors": "Konta z historią przyjętych dowodów: {count}",
+    "identityVerified": "Konta z weryfikacją tożsamości: {count} (funkcja niedostępna)",
+    "notGrades": "Opinie nie wpływają na oceny wiarygodności ani na decyzje recenzentów.",
+    "yourOpinion": "Twoja opinia",
+    "withdraw": "Wycofaj moją opinię",
+    "opinionNote": "Masz jedną opinię na wersję twierdzenia. Zmiana opinii nie zwiększa liczby uczestników."
+  },
+  "official": {
+    "none": "Brak recenzji",
+    "noReviews": "Twierdzenie nie ma jeszcze recenzji. Ocena AI powyżej jest wstępna.",
+    "noneListed": "nie podano",
+    "explain": {
+      "pending": "Oczekuje na recenzje.",
+      "single_review": "Jedna recenzja. Decyzja wpłynie na oceny dopiero po zgodzie {needed} niezależnych recenzentów.",
+      "split": "Recenzenci się nie zgadzają. Potrzebna jest zgoda {needed} recenzentów co do wyniku.",
+      "confirmed": "Potwierdzona przez {needed} niezależnych recenzentów. Wpływa na oceny wiarygodności.",
+      "disputed": "Decyzja jest sporna: trwa niezależna recenzja, a jej wpływ na oceny jest wstrzymany.",
+      "reversed": "Decyzja została odwrócona po odwołaniu."
+    },
+    "decisionHistory": "Historia decyzji",
+    "noEvents": "Brak zdarzeń.",
+    "event": {
+      "review_added": "Dodano recenzję",
+      "community_escalation": "Społeczność skierowała sprawę do niezależnej recenzji",
+      "appeal_opened": "Recenzent otworzył niezależną recenzję",
+      "appeal_review_added": "Dodano recenzję odwoławczą",
+      "appeal_upheld": "Odwołanie oddalone — decyzja utrzymana",
+      "appeal_overturned": "Odwołanie uwzględnione — decyzja odwrócona",
+      "created_by_appeal": "Nowa decyzja po odwołaniu"
+    }
+  },
+  "review": {
+    "open": "Dodaj recenzję",
+    "openAppeal": "Dodaj recenzję odwoławczą",
+    "conflicted": "Nie możesz recenzować tego twierdzenia: {reasons}.",
+    "outcome": "Wynik",
+    "newOutcome": "Nowy wynik",
+    "claimStatement": "Twierdzenie (jak je rozumiesz)",
+    "evidence": "Dowody",
+    "contrary": "Dowody przeciwne",
+    "sourcesHint": "Jedno źródło w wierszu: adres | cytat | uwaga (cytat i uwaga opcjonalne).",
+    "reasoning": "Uzasadnienie",
+    "submit": "Zapisz recenzję",
+    "submitAppeal": "Zapisz recenzję odwoławczą",
+    "saved": "Recenzja zapisana.",
+    "verdict": "Rozstrzygnięcie",
+    "verdicts": {
+      "uphold": "Utrzymać decyzję",
+      "overturn": "Zmienić decyzję"
+    },
+    "note": "Uzasadnienie (publiczne)"
+  },
+  "version": {
+    "open": "Zmień brzmienie twierdzenia",
+    "explain": "Poprawka bez zmiany sensu zachowuje głosy i recenzje. Istotna zmiana tworzy nową wersję bez odziedziczonych głosów i recenzji.",
+    "wording": "Nowe brzmienie",
+    "contextNote": "Notka kontekstowa (opcjonalnie)",
+    "material": "Rodzaj zmiany",
+    "minor": "Poprawka bez zmiany sensu (np. pisownia)",
+    "major": "Istotna zmiana — nowa wersja",
+    "reason": "Powód zmiany (publiczny)",
+    "submit": "Zapisz zmianę"
+  },
+  "appeal": {
+    "title": "Odwołania",
+    "none": "Brak odwołań.",
+    "status": {
+      "open": "W toku",
+      "upheld": "Decyzja utrzymana",
+      "overturned": "Decyzja zmieniona"
+    },
+    "origin": {
+      "community_escalation": "Skierowane przez społeczność",
+      "reviewer_opened": "Otwarte przez recenzenta"
+    },
+    "reviews": "Recenzje odwoławcze: {count} (potrzebna zgoda {needed} recenzentów spoza pierwotnej decyzji)",
+    "pausedNote": "Dopóki odwołanie trwa, decyzja jest sporna, a jej wpływ na oceny wstrzymany."
+  },
+  "challenge": {
+    "title": "Zakwestionowania",
+    "rule": "Automatyczne skierowanie do niezależnej recenzji: co najmniej {supporters} uprawnionych kont i {share}% uprawnionych głosujących popiera zakwestionowanie (zasady próbne).",
+    "none": "Brak zakwestionowań.",
+    "add": "Zakwestionuj decyzję",
+    "requestReview": "Poproś o oficjalną recenzję",
+    "explain": "Wyjaśnij, co jest nie tak, i podaj co najmniej jedno źródło. Zakwestionowanie jest publiczne.",
+    "explanation": "Wyjaśnienie (min. 30 znaków)",
+    "evidence": "Dowody",
+    "submit": "Wyślij zakwestionowanie",
+    "added": "Zakwestionowanie dodane. Twój głos poparcia został zapisany.",
+    "status": {
+      "open": "Otwarte",
+      "escalated": "Skierowane do recenzji",
+      "resolved": "Rozstrzygnięte",
+      "rejected": "Odrzucone"
+    },
+    "counts": "Uprawnieni: za {supportEligible}, przeciw {opposeEligible} · wszystkie konta: za {supportTotal}, przeciw {opposeTotal}",
+    "support": "Popieram",
+    "oppose": "Nie popieram",
+    "countedEligible": "Głos zapisany i liczony do progu.",
+    "countedNotEligible": "Głos zapisany, ale nie liczy się do progu automatycznego (konto nie spełnia jeszcze kryteriów uprawnienia).",
+    "escalatedNow": "Próg osiągnięty — sprawa trafiła do niezależnej recenzji.",
+    "appealOpen": "Trwa odwołanie — nowe dowody dodaj w dyskusji lub jako dowód.",
+    "closedNote": "Rozstrzygnięcie",
+    "closed": {
+      "appeal_upheld": "Decyzja utrzymana po odwołaniu",
+      "appeal_overturned": "Decyzja zmieniona po odwołaniu",
+      "decision_confirmed": "Rozpatrzone w potwierdzonej decyzji"
+    },
+    "reviewerNote": "Uzasadnienie (publiczne, min. 20 znaków)",
+    "openAppeal": "Otwórz niezależną recenzję",
+    "resolve": "Oznacz jako rozpatrzone",
+    "reject": "Odrzuć zakwestionowanie"
+  },
+  "comments": {
+    "title": "Dyskusja",
+    "lead": "Podawaj źródła — adresy w treści komentarza zapisujemy jako źródła.",
+    "empty": "Brak komentarzy.",
+    "add": "Dodaj komentarz",
+    "reply": "Odpowiedz",
+    "hint": "Wklej adresy źródeł w treści. Bez obraźliwych treści i danych osobowych.",
+    "submit": "Wyślij",
+    "delete": "Usuń",
+    "confirmDelete": "Usunąć komentarz?",
+    "hidden": "[Komentarz ukryty przez moderację]",
+    "deleted": "[Komentarz usunięty]",
+    "blockedAuthor": "Komentarz osoby, którą blokujesz (pokaż)",
+    "sources": "Źródła",
+    "olderVersion": "do wcześniejszej wersji"
+  },
+  "report": {
+    "open": "Zgłoś",
+    "reason": "Powód",
+    "details": "Szczegóły (opcjonalnie)",
+    "submit": "Wyślij zgłoszenie",
+    "sent": "Dziękujemy, zgłoszenie trafi do moderatorów.",
+    "reasons": {
+      "spam": "Spam",
+      "harassment": "Nękanie lub obraźliwe treści",
+      "personal_data": "Dane osobowe",
+      "illegal": "Treść nielegalna",
+      "fabricated_source": "Sfabrykowane źródło",
+      "manipulation": "Manipulacja / skoordynowane działanie",
+      "other": "Inne"
+    },
+    "targets": {
+      "claim": "Sprawdzenie",
+      "comment": "Komentarz",
+      "evidence": "Dowód",
+      "challenge": "Zakwestionowanie",
+      "user": "Konto"
+    },
+    "hide": "Ukryj treść",
+    "dismiss": "Oddal zgłoszenie"
+  },
+  "block": {
+    "block": "Blokuj",
+    "unblock": "Odblokuj"
+  },
+  "bookmarks": {
+    "title": "Zapisane sprawdzenia",
+    "lead": "Otrzymasz powiadomienie, gdy zmieni się ocena, decyzja lub brzmienie zapisanego sprawdzenia.",
+    "empty": "Nie masz zapisanych sprawdzeń.",
+    "savedAt": "zapisano"
+  },
+  "notifications": {
+    "title": "Powiadomienia",
+    "empty": "Brak powiadomień.",
+    "markAll": "Oznacz wszystkie jako przeczytane",
+    "new": "Nowe",
+    "open": "Otwórz",
+    "kind": {
+      "research_completed": "Badanie zakończone",
+      "research_needs_clarification": "Badanie wymaga doprecyzowania",
+      "research_failed": "Badanie nie powiodło się",
+      "claim_new_assessment": "Nowa wersja oceny w zapisanym sprawdzeniu",
+      "claim_new_version": "Nowa wersja twierdzenia w zapisanym sprawdzeniu",
+      "claim_decision": "Decyzja recenzentów w zapisanym sprawdzeniu",
+      "claim_disputed": "Decyzja w zapisanym sprawdzeniu jest sporna",
+      "claim_appeal_resolved": "Rozstrzygnięto odwołanie w zapisanym sprawdzeniu",
+      "claim_correction": "Korekta w zapisanym sprawdzeniu",
+      "evidence_decided": "Rozpatrzono Twój dowód",
+      "comment_reply": "Odpowiedź na Twój komentarz",
+      "reviewer_invitation": "Zaproszenie do grona recenzentów",
+      "role_changed": "Zmiana Twojej roli",
+      "report_handled": "Rozpatrzono Twoje zgłoszenie",
+      "challenge_closed": "Rozstrzygnięto Twoje zakwestionowanie"
+    }
+  },
+  "invitation": {
+    "title": "Zaproszenie do grona recenzentów",
+    "twoFactorNote": "Aby recenzować, musisz włączyć weryfikację dwuetapową w ustawieniach.",
+    "accept": "Przyjmuję",
+    "decline": "Odrzucam"
+  },
+  "profile": {
+    "joined": "Konto od",
+    "pseudonym": "Konta są pseudonimowe. Liczymy konta, a nie osoby.",
+    "grade": "Ocena wiarygodności",
+    "gradeLead": "Na podstawie wyraźnych twierdzeń tego konta sprawdzonych w czytoprawda.",
+    "noAssertions": "To konto nie składało wyraźnych twierdzeń.",
+    "evidence": "Historia dowodów",
+    "evidenceCounts": "Przyjęte dowody: {accepted} w {checks} sprawdzeniach (do uprawnienia potrzeba {needed} w {neededChecks}).",
+    "noEvidence": "Brak dowodów.",
+    "published": "Opublikowane sprawdzenia",
+    "noPublished": "Brak.",
+    "reviewing": "Rola recenzenta",
+    "reviewCount": {
+      "one": "{count} recenzja",
+      "few": "{count} recenzje",
+      "many": "{count} recenzji",
+      "other": "{count} recenzji"
+    }
+  },
+  "grade": {
+    "band": {
+      "insufficient_history": "Za krótka historia",
+      "mostly_supported": "Głównie potwierdzone",
+      "mixed": "Mieszane",
+      "frequent_inaccuracies": "Częste nieścisłości w sprawdzonych twierdzeniach"
+    },
+    "share": "{share} potwierdzonych ({supported} z {eligible})",
+    "scope": "Ocena opisuje wyłącznie twierdzenia sprawdzone w czytoprawda. Poniżej {min} rozstrzygniętych twierdzeń nie wystawiamy oceny.",
+    "publisherNote": "Oceniamy tylko twierdzenia wyraźnie przypisane temu wydawcy i niezależnie zweryfikowane. Mogą nie reprezentować całej jego pracy.",
+    "sample": "Liczba rozstrzygniętych twierdzeń",
+    "period": "Okres decyzji",
+    "topics": "Tematy",
+    "excluded": "Nieliczone",
+    "excludedDetail": "nierozstrzygnięte: {unresolved}, sporne (wstrzymane): {disputed}, niefaktograficzne: {nonFactual}",
+    "corrections": "Korekty autora",
+    "decisions": "Decyzje, na których opiera się ocena",
+    "noItems": "Brak twierdzeń.",
+    "effect": {
+      "accurate": "trafne",
+      "inaccurate": "nietrafne",
+      "excluded": "nieliczone",
+      "paused": "wstrzymane (spór)",
+      "unresolved": "nierozstrzygnięte"
+    },
+    "noPowers": "Oceny nie dają uprawnień recenzenckich ani większej wagi głosu."
+  },
+  "reputation": {
+    "applied": "uwzględniono decyzję",
+    "paused": "wstrzymano (spór)",
+    "resumed": "przywrócono po odwołaniu",
+    "reversed": "cofnięto (decyzja odwrócona)"
+  },
+  "speaker": {
+    "listTitle": "Osoby i wydawcy",
+    "listLead": "Osoby, wydawcy i organizacje, którym przypisano wyraźne twierdzenia.",
+    "empty": "Brak.",
+    "verifiedAssertions": {
+      "one": "{count} zweryfikowane twierdzenie",
+      "few": "{count} zweryfikowane twierdzenia",
+      "many": "{count} zweryfikowanych twierdzeń",
+      "other": "{count} zweryfikowanego twierdzenia"
+    },
+    "gradeLead": "Na podstawie zweryfikowanych, wyraźnie przypisanych twierdzeń i potwierdzonych decyzji.",
+    "events": "Historia wpływu decyzji",
+    "noEvents": "Brak zdarzeń.",
+    "seeCheck": "zobacz sprawdzenie"
+  },
+  "source": {
+    "address": "Adres",
+    "publisher": "Wydawca",
+    "unknown": "nieznana",
+    "fingerprint": "Odcisk treści",
+    "notGraded": "Cytowanie źródła nie oznacza oceny jego wydawcy.",
+    "citedIn": "Cytowane w sprawdzeniach"
+  },
+  "settings": {
+    "title": "Ustawienia konta",
+    "signedInAs": "Zalogowano jako @{handle}",
+    "publicProfile": "Profil publiczny",
+    "profile": "Profil",
+    "bio": "Opis (publiczny)",
+    "bioHint": "Do 500 znaków. Nie podawaj danych, których nie chcesz upubliczniać.",
+    "twoFactor": "Weryfikacja dwuetapowa",
+    "twoFactorRequired": "Jako recenzent lub administrator musisz mieć włączoną weryfikację dwuetapową.",
+    "twoFactorLead": "Użyj aplikacji uwierzytelniającej (TOTP). Podaj hasło, zeskanuj kod QR i wpisz kod z aplikacji.",
+    "twoFactorStart": "Włącz",
+    "twoFactorConfirm": "Potwierdź kod",
+    "twoFactorOn": "Weryfikacja dwuetapowa jest włączona.",
+    "twoFactorDisable": "Wyłącz weryfikację dwuetapową",
+    "backupCodes": "Kody zapasowe — zapisz je w bezpiecznym miejscu (pokażemy je tylko raz):",
+    "backupSaved": "Zapisałem kody",
+    "qrAlt": "Kod QR do aplikacji uwierzytelniającej",
+    "secretManual": "Lub wpisz ręcznie klucz",
+    "password": "Hasło",
+    "currentPassword": "Obecne hasło",
+    "changePassword": "Zmień hasło",
+    "passwordChanged": "Hasło zmienione. Inne sesje zostały wylogowane.",
+    "identity": "Weryfikacja tożsamości",
+    "identityUnavailable": "Opcjonalna weryfikacja tożsamości (np. mObywatel) nie jest jeszcze dostępna. Konto e-mail daje pełny dostęp do serwisu.",
+    "blocked": "Zablokowane konta",
+    "noBlocked": "Nie blokujesz nikogo.",
+    "delete": "Usunięcie konta",
+    "deleteExplain": "Usunięcie jest nieodwracalne. Usuniemy prywatne badania, opinie, głosy, zapisane sprawdzenia i powiadomienia oraz treść komentarzy. Publiczne decyzje i dowody pozostaną bez powiązania z Twoim kontem.",
+    "deleteWord": "USUŃ",
+    "deleteConfirm": "Wpisz {word}, aby potwierdzić",
+    "deleteConfirmMismatch": "Wpisz dokładnie słowo potwierdzenia.",
+    "deleteSubmit": "Usuń konto na zawsze",
+    "retentionLink": "Co dokładnie zostaje usunięte →"
+  },
+  "queue": {
+    "title": "Kolejka recenzji",
+    "lead": "Pozycje, przy których masz konflikt interesów, są oznaczone — nie możesz ich rozstrzygać.",
+    "empty": "Pusto.",
+    "claims": {
+      "one": "Twierdzenia do recenzji ({count})",
+      "few": "Twierdzenia do recenzji ({count})",
+      "many": "Twierdzenia do recenzji ({count})",
+      "other": "Twierdzenia do recenzji ({count})"
+    },
+    "appeals": "Otwarte odwołania ({count})",
+    "challenges": "Zakwestionowania ({count})",
+    "evidence": "Dowody do weryfikacji ({count})",
+    "assertions": "Przypisania do weryfikacji ({count})",
+    "reports": "Zgłoszenia ({count})",
+    "flags": "Sygnały możliwej manipulacji ({count})",
+    "flagsLead": "Automatyczne sygnały do zbadania, nie ustalenia. Ustalenie wymaga zgody dwóch recenzentów.",
+    "reviews": {
+      "one": "{count} recenzja",
+      "few": "{count} recenzje",
+      "many": "{count} recenzji",
+      "other": "{count} recenzji"
+    },
+    "escalated": "pilne: skierowane przez społeczność",
+    "reviewedByMe": "zrecenzowane przeze mnie",
+    "conflict": "konflikt: {reasons}",
+    "canReview": "możesz recenzować"
+  },
+  "conflict": {
+    "published_claim": "opublikowałeś to sprawdzenie",
+    "asserting_speaker": "jesteś autorem przypisanej wypowiedzi",
+    "added_assertion": "dodałeś przypisanie wypowiedzi",
+    "evidence_contributor": "dodałeś dowody",
+    "challenge_creator": "zakwestionowałeś decyzję",
+    "original_reviewer": "recenzowałeś pierwotną decyzję",
+    "challenge_voter": "głosowałeś w zakwestionowaniu"
+  },
+  "flag": {
+    "kind": {
+      "duplicate_evidence": "Powielone dowody",
+      "coordinated_burst": "Skoordynowana fala aktywności",
+      "fabricated_source": "Źródło bez cytowanego fragmentu",
+      "limit_evasion": "Obchodzenie limitów"
+    },
+    "status": {
+      "open": "otwarty",
+      "confirmed": "potwierdzony",
+      "dismissed": "oddalony"
+    },
+    "confirm": "Potwierdzam manipulację",
+    "notConfirmed": "Nie potwierdzam"
+  },
+  "role": {
+    "user": "Użytkownik",
+    "reviewer": "Recenzent",
+    "admin": "Administrator",
+    "owner": "Właściciel"
+  },
+  "reviewers": {
+    "title": "Recenzenci",
+    "lead": "Recenzentami są właściciel i zaproszone osoby. Powołania i odwołania mają publiczne uzasadnienia.",
+    "current": "Obecni",
+    "none": "Brak recenzentów.",
+    "history": "Historia zmian",
+    "noHistory": "Brak zmian.",
+    "twoFactor": "2FA włączone",
+    "noTwoFactor": "2FA wyłączone — nie może recenzować"
+  },
+  "admin": {
+    "title": "Administracja",
+    "budget": "Budżet i koszty",
+    "period": "Okres",
+    "limit": "Limit (USD)",
+    "cap": "Próg wstrzymania nowych badań (USD)",
+    "committed": "Wydane",
+    "reserved": "Zarezerwowane",
+    "available": "Dostępne do progu",
+    "evaluation": "Ewaluacja",
+    "maxPerResearch": "Maks. koszt jednego badania",
+    "provider": "Dostawca",
+    "keyPresent": "klucz API ustawiony",
+    "keyMissing": "brak klucza API",
+    "worker": "Usługa badań",
+    "workerOnline": "działa",
+    "workerOffline": "nie odpowiada",
+    "budgetNote": "Koszty wyliczone z raportów zużycia i cennika; wiążące są kwoty w panelu dostawcy. Zwiększenie budżetu wymaga Twojej wyraźnej decyzji.",
+    "usageByStage": "Zużycie według etapu",
+    "calls": "Zapytania",
+    "newPeriod": "Zatwierdź nowy okres budżetu",
+    "budgetExplain": "Brak aktywnego budżetu. Nowy budżet zwiększa możliwe wydatki — zatwierdź go świadomie.",
+    "periodDays": "Długość okresu (dni)",
+    "confirmation": "Potwierdzenie",
+    "confirmationHint": "Wpisz dokładnie: APPROVE <limit> USD (np. APPROVE 25 USD).",
+    "approveBudget": "Zatwierdź budżet",
+    "reviewers": "Recenzenci",
+    "invite": "Zaproś",
+    "handle": "Pseudonim",
+    "explanation": "Uzasadnienie (publiczne)",
+    "revoke": "Cofnij zaproszenie",
+    "changeRole": "Zmień rolę",
+    "newRole": "Nowa rola",
+    "misconductFlag": "ID potwierdzonego ustalenia (opcjonalnie)",
+    "misconductHint": "Odwołanie z powodu naruszenia wymaga ustalenia potwierdzonego przez dwóch recenzentów.",
+    "suspensions": "Zawieszenia",
+    "suspensionsLead": "Do 7 dni może zastosować jeden administrator. Dłuższe wymagają potwierdzonego ustalenia. 0 dni = zniesienie zawieszenia.",
+    "days": "Dni",
+    "daysHint": "0–365",
+    "suspend": "Zapisz",
+    "flags": "Sygnały manipulacji",
+    "actions": "Działania moderacyjne"
+  },
+  "corrections": {
+    "log": "Rejestr korekt",
+    "seeCheck": "zobacz sprawdzenie"
+  },
+  "correction": {
+    "kind": {
+      "wording": "Zmiana brzmienia",
+      "assessment": "Korekta oceny",
+      "decision_reversal": "Odwrócenie decyzji",
+      "speaker_correction": "Korekta autora wypowiedzi",
+      "attribution": "Korekta przypisania",
+      "reviewer_removal": "Odwołanie recenzenta"
+    }
+  },
+  "apiDocs": {
+    "title": "API (wersja 1)",
+    "lead": "Wersjonowane API używane przez stronę i przyszłe aplikacje mobilne. Pełna specyfikacja OpenAPI:",
+    "access": {
+      "public": "publiczne",
+      "user": "konto",
+      "reviewer": "recenzent",
+      "admin": "administrator",
+      "owner": "właściciel"
+    }
+  },
+  "notFound": {
+    "title": "Nie znaleziono",
+    "body": "Ta strona nie istnieje albo nie masz do niej dostępu.",
+    "home": "Strona główna"
+  },
+  "errorPage": {
+    "title": "Coś poszło nie tak",
+    "body": "Nie udało się wyświetlić strony. Inne części serwisu działają normalnie.",
+    "retry": "Spróbuj ponownie"
+  },
+  "errors": {
+    "not_found": "Nie znaleziono.",
+    "forbidden": "Brak uprawnień.",
+    "unauthorized": "Zaloguj się, aby kontynuować.",
+    "untrusted_origin": "Żądanie z niezaufanego źródła zostało odrzucone.",
+    "internal_error": "Wystąpił nieoczekiwany błąd. Spróbuj ponownie.",
+    "validation_failed": "Sprawdź poprawność formularza.",
+    "invalid_transition": "Ta zmiana stanu nie jest dozwolona.",
+    "duplicate": "To już istnieje.",
+    "retry_later": "Serwis jest zajęty. Spróbuj ponownie.",
+    "invalid_json": "Niepoprawne dane.",
+    "payload_too_large": "Za dużo danych.",
+    "rate_limited": "Przekroczono limit działań. Spróbuj później.",
+    "account_suspended": "Konto jest zawieszone — nie możesz teraz publikować ani uczestniczyć.",
+    "two_factor_required": "Ta czynność wymaga włączonej weryfikacji dwuetapowej (Ustawienia).",
+    "reviewer_only": "Tylko dla recenzentów.",
+    "admin_only": "Tylko dla administratorów.",
+    "owner_only": "Tylko dla właściciela.",
+    "conflict_of_interest": "Konflikt interesów — nie możesz rozstrzygać tej sprawy.",
+    "provider_not_configured": "Nowe badania są wyłączone: brak klucza API dostawcy AI.",
+    "pricing_unknown": "Nieznany cennik skonfigurowanego modelu — badania są wstrzymane.",
+    "budget_exhausted": "Osiągnięto próg wydatków — nowe płatne badania są wstrzymane. Istniejące sprawdzenia działają normalnie.",
+    "budget_period_missing": "Brak zatwierdzonego budżetu — nowe płatne badania są wstrzymane (uruchom npm run local:setup).",
+    "evaluation_budget_exhausted": "Wyczerpano budżet ewaluacji.",
+    "idempotency_key_required": "Brak klucza idempotencji.",
+    "idempotency_conflict": "Konflikt klucza idempotencji.",
+    "invalid_url": "Nieprawidłowy adres (dozwolone http/https).",
+    "input_too_short": "Treść jest za krótka.",
+    "invalid_answer": "Nieprawidłowa odpowiedź.",
+    "not_awaiting_clarification": "Badanie nie czeka na doprecyzowanie.",
+    "not_retryable": "Tego badania nie można ponowić.",
+    "not_cancellable": "Tego badania nie można anulować.",
+    "state_changed": "Stan zmienił się w międzyczasie. Odśwież stronę.",
+    "research_not_completed": "Badanie nie jest zakończone.",
+    "research_without_assessment": "Badanie nie ma wyniku do publikacji.",
+    "invalid_topic": "Nieprawidłowy temat.",
+    "refresh_not_allowed": "Ponowne badanie może zlecić autor publikacji lub recenzent.",
+    "claim_not_found": "Nie znaleziono sprawdzenia.",
+    "claim_hidden": "Sprawdzenie jest ukryte.",
+    "invalid_stance": "Nieprawidłowy wybór.",
+    "invalid_comment": "Komentarz musi mieć od 2 do 5000 znaków.",
+    "blocked_by_author": "Autor komentarza Cię zablokował.",
+    "invalid_quote": "Cytat ma nieprawidłową długość.",
+    "invalid_explanation": "Wyjaśnienie ma nieprawidłową długość.",
+    "evidence_already_submitted": "To źródło już dodałeś do tej wersji.",
+    "evidence_already_decided": "Dowód ma już ten status.",
+    "explanation_required": "Wymagane jest uzasadnienie.",
+    "challenge_needs_explanation": "Zakwestionowanie wymaga wyjaśnienia (min. 30 znaków).",
+    "challenge_needs_evidence": "Zakwestionowanie wymaga co najmniej jednego źródła.",
+    "appeal_already_open": "Trwa już odwołanie od tej decyzji.",
+    "challenge_closed": "Zakwestionowanie jest zamknięte.",
+    "no_decision_to_appeal": "Brak decyzji do odwołania.",
+    "decision_not_confirmed": "Decyzja nie jest potwierdzona.",
+    "decision_not_disputed": "Decyzja nie jest sporna.",
+    "escalated_challenge_cannot_be_rejected": "Skierowanego zakwestionowania nie można odrzucić.",
+    "resolve_through_appeal": "To zakwestionowanie rozstrzyga odwołanie.",
+    "decision_closed": "Decyzja jest zamknięta — można ją zakwestionować.",
+    "decision_missing": "Brak decyzji.",
+    "already_reviewed": "Już zrecenzowałeś tę sprawę.",
+    "review_needs_evidence": "Recenzja z rozstrzygnięciem faktów wymaga źródeł.",
+    "invalid_claim_statement": "Uzupełnij twierdzenie.",
+    "invalid_reasoning": "Uzasadnienie musi mieć co najmniej 20 znaków.",
+    "invalid_verdict": "Nieprawidłowe rozstrzygnięcie.",
+    "uphold_must_keep_outcome": "Utrzymanie decyzji zachowuje jej wynik.",
+    "overturn_must_change_outcome": "Zmiana decyzji wymaga innego wyniku.",
+    "appeal_closed": "Odwołanie jest zamknięte.",
+    "assertion_already_decided": "Przypisanie zostało już rozpatrzone.",
+    "invalid_speaker": "Podaj nazwę osoby lub wydawcy.",
+    "invalid_wording": "Brzmienie musi mieć od 5 do 2000 znaków.",
+    "wording_unchanged": "Brzmienie się nie zmieniło.",
+    "already_reported": "Już to zgłosiłeś.",
+    "cannot_report_own_content": "Nie możesz zgłosić własnej treści.",
+    "report_closed": "Zgłoszenie jest zamknięte.",
+    "cannot_hide_target": "Tego elementu nie można ukryć.",
+    "cannot_block_self": "Nie możesz zablokować siebie.",
+    "flag_closed": "Sygnał jest zamknięty.",
+    "invalid_duration": "Nieprawidłowy czas.",
+    "cannot_suspend_self": "Nie możesz zawiesić siebie.",
+    "cannot_suspend_owner": "Nie można zawiesić właściciela.",
+    "long_suspension_needs_confirmed_finding": "Zawieszenie dłuższe niż 7 dni wymaga ustalenia potwierdzonego przez dwóch recenzentów.",
+    "misconduct_needs_confirmed_finding": "Odwołanie z powodu naruszenia wymaga potwierdzonego ustalenia.",
+    "user_not_found": "Nie znaleziono konta.",
+    "already_privileged": "To konto ma już uprawnienia.",
+    "invitation_pending": "Zaproszenie już czeka.",
+    "invitation_closed": "Zaproszenie jest zamknięte.",
+    "cannot_change_own_role": "Nie możesz zmienić własnej roli.",
+    "owner_role_fixed": "Roli właściciela nie można zmienić.",
+    "use_invitation": "Recenzentów powołuje się przez zaproszenie.",
+    "role_unchanged": "Rola się nie zmieniła.",
+    "invalid_locale": "Nieprawidłowy język.",
+    "cap_above_limit": "Próg nie może przekraczać limitu.",
+    "confirmation_mismatch": "Potwierdzenie się nie zgadza.",
+    "period_active": "Okres budżetu jest już aktywny.",
+    "owner_cannot_delete": "Konta właściciela nie można usunąć.",
+    "deadline_exceeded": "Przekroczono limit czasu."
+  }
+}

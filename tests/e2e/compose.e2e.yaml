@@ -1,0 +1,11 @@
+# Test-only override: exposes the database and SMTP on localhost so the end-to-end runner can
+# prepare data. Never use for normal operation.
+#   docker compose -f compose.yaml -f tests/e2e/compose.e2e.yaml up -d
+services:
+  db:
+    ports:
+      - "127.0.0.1:${E2E_DB_PORT:-55433}:5432"
+  mailpit:
+    ports:
+      - "127.0.0.1:${MAILPIT_PORT:-8025}:8025"
+      - "127.0.0.1:${E2E_SMTP_PORT:-1125}:1025"
